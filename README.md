@@ -22,10 +22,24 @@ from [DarqlineMP/server releases](https://github.com/DarqlineMP/server/releases)
 and the resources archive, which brings the `accounts` resource the modes depend on. Then:
 
 1. Unpack the resources archive next to the server, so the server folder holds `resources/`.
-2. Copy `modes`, `freeroam` and `gangwars` from this repository's `resources/` into the server's `resources/`. A
-   community mode's README says how to add it.
-3. Start them: `DARQLINEMP_RESOURCES_STARTUP=accounts,modes,freeroam,gangwars darqlinemp-server` (on Windows, set the
-   variable with `$env:DARQLINEMP_RESOURCES_STARTUP = "accounts,modes,freeroam,gangwars"` first).
+2. Copy the folders of this repository's `resources/` into the server's `resources/`.
+3. Start the server from its folder with the modes in its startup list. On Linux:
+
+   ```sh
+   DARQLINEMP_RESOURCES_STARTUP=accounts,modes,freeroam,gangwars ./darqlinemp-server
+   ```
+
+   On Windows, in PowerShell:
+
+   ```powershell
+   $env:DARQLINEMP_RESOURCES_STARTUP = "accounts,modes,freeroam,gangwars"
+   .\darqlinemp-server.exe
+   ```
+
+   Add a community mode's name to the list to play it too, for example `deathmatch`.
+4. In the DarqlineMP launcher, open **Direct connect** and connect to `127.0.0.1:23277`. The game opens on the mode
+   page. The launcher must be on the same protocol revision as the server release
+   ([Connect to it](https://docs.darqline.com/start/#connect-to-it)).
 
 The official server also sets `DARQLINEMP_AUTH_RESOURCE=accounts`, so players keep their profile through the
 launcher. Without it, everyone joins as a guest. [Hosting](https://docs.darqline.com/server/) covers the rest of the
