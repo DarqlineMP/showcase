@@ -1,2 +1,2 @@
 -- The official server's set of modes, for the tests that cross from one mode to another (tests/). It holds no logic:
--- the server starts `modes`, `freeroam` and `gangwars` from its startup list.
+-- the server starts the modes from its startup list.

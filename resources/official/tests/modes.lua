@@ -1,6 +1,9 @@
--- Players crossing between the modes of the official server through the coordinator. Freeroam registers first and
--- gets worlds 1000..1999 for its heists, so Gang Wars plays in world 2000.
-local GANG_WORLD = 2000
+-- Players crossing between the modes of the official server through the coordinator. The test world starts the
+-- deathmatch first, which gets world 1000; Freeroam gets worlds 1001..2000 for its heists and Gang Wars plays in 2001.
+local GANG_WORLD = 2001
+local DEATHMATCH_WORLD = 1000
+local JAN_1 = 1798761600 -- 2027-01-01 00:00 UTC, within the deathmatch's trial
+local FEB_1 = 1801440000 -- 2027-02-01 00:00 UTC, the trial is over
 local ANNOUNCE_MS = 60000
 local CAPTURE_MS = 90000
 local GROVE_EXIT = { 2496.05, -1692.73 }
@@ -115,4 +118,61 @@ test("leaving Gang Wars in a fight asks a fighter to confirm, and Go to Freeroam
     w:advance(200)
     assert_eq(carl:virtual_world(), 0)
     assert_eq(card(w, "freeroam"), 1)
+end)
+
+local function to_deathmatch(w, p)
+    w:call("modes", "choose", p:id())
+    w:advance(200)
+    p:view_action("choose", { mode = "deathmatch" })
+    w:advance(1000)
+end
+
+test("a Freeroam player plays the deathmatch and goes back to the place it left", function(w)
+    w:set_unix_time(JAN_1)
+    local carl = join(w, "Carl", "freeroam")
+    carl:walk_to(2470.0, -1660.0, 13.3)
+    to_deathmatch(w, carl)
+    assert_eq(carl:virtual_world(), DEATHMATCH_WORLD)
+    assert_eq(card(w, "freeroam"), 0)
+    assert_eq(card(w, "deathmatch"), 1)
+
+    w:call("modes", "choose", carl:id()) -- Change mode on the kills table
+    w:advance(200)
+    carl:view_action("choose", { mode = "freeroam" })
+    w:advance(200)
+    assert_eq(carl:virtual_world(), 0)
+    local x, y = carl:position()
+    assert_near(x, 2470.0, 1.0, "back where it left the city")
+    assert_near(y, -1660.0, 1.0)
+    assert_eq(card(w, "deathmatch"), 0)
+end)
+
+test("leaving the deathmatch with kills asks to confirm", function(w)
+    w:set_unix_time(JAN_1)
+    local carl, kane = join(w, "Carl", "freeroam"), join(w, "Kane", "freeroam")
+    to_deathmatch(w, carl)
+    to_deathmatch(w, kane)
+    kane:walk_to(carl:position())
+    kane:die(carl)
+    w:call("modes", "choose", carl:id())
+    w:advance(200)
+    carl:view_action("choose", { mode = "freeroam" })
+    w:advance(200)
+    assert_eq(carl:view().topics.modes.warning.text, "Your 1 kills this round are lost if you leave.")
+    assert_eq(carl:virtual_world(), DEATHMATCH_WORLD, "nothing happens before the confirmation")
+    carl:view_action("choose", { mode = "freeroam", confirm = true })
+    w:advance(200)
+    assert_eq(carl:virtual_world(), 0)
+end)
+
+test("the end of the deathmatch's trial sends its players to Freeroam", function(w)
+    w:set_unix_time(JAN_1)
+    local carl = join(w, "Carl", "freeroam")
+    to_deathmatch(w, carl)
+    w:set_unix_time(FEB_1)
+    w:advance(1100)
+    assert_eq(carl:virtual_world(), 0)
+    assert_eq(carl:view(), nil, "Freeroam takes it without the page")
+    assert_eq(card(w, "freeroam"), 1)
+    assert_eq(card(w, "deathmatch"), 0)
 end)
