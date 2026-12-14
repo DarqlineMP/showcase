@@ -25,5 +25,5 @@ Two players, A and B.
    `Kills 1`, both see the kill in the kill feed, and B respawns on the street after three seconds.
 4. A presses the Menu key: the kills table lists A with 1 kill. **Change mode** opens the mode page; picking Freeroam
    asks A to confirm that its kills are lost. A confirms and appears in the city.
-5. The operator runs `stop deathmatch` in the server console while B plays it: B goes to Freeroam without reconnecting,
+5. The operator runs `resource stop deathmatch` in the server console while B plays it: B goes to Freeroam without reconnecting,
    and the card leaves the mode page.
