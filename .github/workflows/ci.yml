@@ -36,14 +36,14 @@ jobs:
           mkdir -p "$srv"
           tar -xzf "$release/darqlinemp-server-$version-linux-x86_64.tar.gz" -C "$srv" --strip-components=1
           tar -xzf "$release/darqlinemp-resources-$version.tar.gz" -C "$srv"
-          for r in modes freeroam gangwars official; do cp -r "resources/$r" "$srv/resources/"; done
+          cp -r resources/. "$srv/resources/"
           echo "SRV=$srv" >> "$GITHUB_ENV"
 
       - name: Tests
         working-directory: ${{ env.SRV }}
         run: |
           status=0
-          for r in modes freeroam gangwars official; do
-            ./darqlinemp-server test "$r" || status=1
+          for dir in "$GITHUB_WORKSPACE"/resources/*/; do
+            ./darqlinemp-server test "$(basename "$dir")" || status=1
           done
           exit $status

@@ -21,7 +21,8 @@ from [DarqlineMP/server releases](https://github.com/DarqlineMP/server/releases)
 and the resources archive, which brings the `accounts` resource the modes depend on. Then:
 
 1. Unpack the resources archive next to the server, so the server folder holds `resources/`.
-2. Copy `modes`, `freeroam` and `gangwars` from this repository's `resources/` into the server's `resources/`.
+2. Copy `modes`, `freeroam` and `gangwars` from this repository's `resources/` into the server's `resources/`. A
+   community mode's README says how to add it.
 3. Start them: `DARQLINEMP_RESOURCES_STARTUP=accounts,modes,freeroam,gangwars darqlinemp-server` (on Windows, set the
    variable with `$env:DARQLINEMP_RESOURCES_STARTUP = "accounts,modes,freeroam,gangwars"` first).
 
@@ -31,19 +32,21 @@ server's settings.
 
 ## Tests
 
-Each resource keeps its tests in `tests/`. With this repository's resources in the server's `resources/` as above (with
-`official` too), run them from the server folder:
+Each resource keeps its tests in `tests/`. With all of this repository's resources in the server's `resources/`, run a
+resource's tests from the server folder:
 
 ```sh
 darqlinemp-server test modes
-darqlinemp-server test freeroam
-darqlinemp-server test gangwars
-darqlinemp-server test official
 ```
 
 CI runs the same tests on every push and pull request, on the server release in `server-version`. When a new server
 release comes out, a pull request that raises `server-version` must pass them on that release. The official server
 runs a tag of this repository only on the server release that the tag names.
+
+## Contributing
+
+Fixes and new community modes come as pull requests: [CONTRIBUTING.md](CONTRIBUTING.md) says what a community mode
+brings, how it is reviewed and how its trial on the official server works.
 
 ## License
 

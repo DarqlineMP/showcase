@@ -29,6 +29,7 @@ dlmp.add_event_handler("resource_start", dlmp.resource_root, function()
         description = "Circuit races for up to eight drivers.",
         order = 10,
         worlds = 4,
+        ends = "2027-03-31",
         root = tostring(dlmp.resource_root),
     })
     -- block.first .. block.first + block.count - 1 are this mode's worlds.
@@ -42,7 +43,7 @@ coordinator's manifest.
 
 | Function | Use |
 |---|---|
-| `register(card)` | Called once from `resource_start`. `card.resource` is the mode's resource name, `title` and `description` show on the page, `order` sorts the cards (lower first), `worlds` is how many virtual worlds the mode needs, `root` is `tostring(dlmp.resource_root)`. Returns `{ first, count }`, a block of worlds no other mode gets; a mode that restarts gets the same block. A bad card raises an error. |
+| `register(card)` | Called once from `resource_start`. `card.resource` is the mode's resource name, `title` and `description` show on the page, `order` sorts the cards (lower first), `worlds` is how many virtual worlds the mode needs, `ends` (optional) is the last day the mode is on the page (`YYYY-MM-DD`, UTC), `root` is `tostring(dlmp.resource_root)`. Returns `{ first, count }`, a block of worlds no other mode gets; a mode that restarts gets the same block. A bad card raises an error. |
 | `release(mode, id)` | The mode lets player `id` go after dropping its own state of the player; the player goes to Freeroam. |
 | `choose(id)` | Opens the mode page for player `id`, for a "Change mode" item in the mode's own menu. |
 
@@ -67,5 +68,8 @@ coordinator's manifest.
 - When a mode stops, the coordinator sends its players to Freeroam without calling the mode's `leave`. The mode's own
   `resource_stop` handler undoes the player state that outlives the resource, such as a frozen player or HUD lines.
   Restart `modes` only together with the modes.
+- A mode with an `ends` date shows it on its card. At 00:00 UTC on the next day the coordinator takes the mode off the
+  page, calls its `leave` for each of its players and sends them to Freeroam. The mode keeps running until the operator
+  stops it. The default mode has no end date.
 - Before a player's first choice it is in no mode and has not spawned. When `modes` starts with players online, each
   of them gets the page, in no mode.

@@ -16,6 +16,9 @@ function card(mode, node) {
   if (mode.status) {
     parts.push(ui.el("p", "status", mode.status));
   }
+  if (mode.ends) {
+    parts.push(ui.el("p", "ends", mode.ends));
+  }
   const footer = ui.el("footer");
   footer.append(ui.el("span", "players", ui.count(mode.players, "player")));
   if (mode.current) {

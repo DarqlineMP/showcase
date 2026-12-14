@@ -12,8 +12,23 @@ local MENU_KEY = "F3"
 -- The blocks of worlds the modes get start here, apart from world 0, which belongs to the default mode.
 local FIRST_WORLD = 1000
 local REFRESH_MS = 1000
+local DAY = 86400
+local MONTHS = {
+    "January",
+    "February",
+    "March",
+    "April",
+    "May",
+    "June",
+    "July",
+    "August",
+    "September",
+    "October",
+    "November",
+    "December",
+}
 
--- resource name -> { name, title, description, order, default, root, proxy, block }
+-- resource name -> { name, title, description, order, default, root, proxy, block, ends, until_text, retired }
 local modes = {}
 -- resource name -> { first, count }: a mode that restarts gets its block back.
 local blocks = {}
@@ -23,10 +38,17 @@ local current = {}
 -- player id -> { view, revision, raise, warning = { mode, text }|nil, notice = string|nil }
 local pages = {}
 
+-- A mode with an end date leaves the page at 00:00 UTC of the day after it.
+local function on_page(mode)
+    return not mode.ends or dlmp.unix_time() < mode.ends
+end
+
 local function sorted()
     local list = {}
     for _, mode in pairs(modes) do
-        list[#list + 1] = mode
+        if on_page(mode) then
+            list[#list + 1] = mode
+        end
     end
     table.sort(list, function(a, b)
         if a.order ~= b.order then
@@ -67,6 +89,7 @@ local function snapshot(id)
             description = mode.description,
             players = math.tointeger(card.players) or 0,
             status = type(card.status) == "string" and card.status or nil,
+            ends = mode.until_text,
             current = current[id] == mode.name,
         }
     end
@@ -128,7 +151,7 @@ local function switch(player, name, confirmed)
     local id = player:id()
     local page = pages[id]
     local target = modes[name]
-    if not target then
+    if not target or not on_page(target) then
         page.warning, page.notice = nil, "This mode is not available now."
         push(id)
         return
@@ -234,10 +257,27 @@ function open(player, notice)
     return true
 end
 
+-- The end of the last day of `text` (YYYY-MM-DD, UTC) in unix seconds and the date as the page shows it, or nil.
+local function last_day(text)
+    local year, month, day = string.match(text, "^(%d%d%d%d)%-(%d%d)%-(%d%d)$")
+    if not year then
+        return nil
+    end
+    year, month, day = math.tointeger(tonumber(year)), math.tointeger(tonumber(month)), math.tointeger(tonumber(day))
+    local start = dlmp.time({ year = year, month = month, day = day })
+    local date = start and dlmp.date(start)
+    -- dlmp.time carries an out-of-range day into the next month: 2027-02-30 is not a date.
+    if not date or date.month ~= month or date.day ~= day then
+        return nil
+    end
+    return start + DAY, string.format("%s %d, %d", MONTHS[month], day, year)
+end
+
 --- Exported: a mode registers from its `resource_start` with its card: `resource` (its resource name), `title`,
 --- `description`, `order` (place on the page, lower first), `worlds` (how many worlds of its own it needs), `default`
---- (the mode released players go to; it plays in world 0) and `root` (`tostring(dlmp.resource_root)`, by which the
---- coordinator tells its stop). Returns `{ first, count }`, its block of worlds. A bad card raises an error.
+--- (the mode released players go to; it plays in world 0), `ends` (the last day it is on the page, YYYY-MM-DD in UTC)
+--- and `root` (`tostring(dlmp.resource_root)`, by which the coordinator tells its stop). Returns `{ first, count }`,
+--- its block of worlds. A bad card raises an error.
 function register(card)
     assert(type(card) == "table", "register takes a card")
     local name = card.resource
@@ -246,6 +286,12 @@ function register(card)
     assert(type(card.root) == "string", "the card of " .. name .. " has no root")
     local count = math.tointeger(card.worlds or 0)
     assert(count and count >= 0, "the card of " .. name .. " asks for a bad number of worlds")
+    local ends, until_text
+    if card.ends ~= nil then
+        assert(not card.default, "the default mode " .. name .. " cannot have an end date")
+        ends, until_text = last_day(tostring(card.ends))
+        assert(ends, "the card of " .. name .. " has a bad end date, not YYYY-MM-DD")
+    end
     if card.default then
         local other = default_mode()
         assert(not other or other.name == name, "the default mode is " .. (other and other.name or "?") .. " already")
@@ -266,8 +312,14 @@ function register(card)
         root = card.root,
         proxy = proxy,
         block = block,
+        ends = ends,
+        until_text = until_text and "Until " .. until_text,
     }
     print(string.format("modes: %s registered, worlds %d..%d", name, block.first, block.first + block.count - 1))
+    modes[name].retired = not on_page(modes[name])
+    if modes[name].retired then
+        print("modes: " .. name .. " is past its end date and stays off the page")
+    end
     return { first = block.first, count = block.count }
 end
 
@@ -292,6 +344,25 @@ function choose(id)
     return player ~= nil and open(player)
 end
 
+-- A mode past its end date lets its players go to the default mode; it keeps running until the operator stops it.
+local function retire_ended()
+    for name, mode in pairs(modes) do
+        local ended = not on_page(mode)
+        if ended and not mode.retired then
+            print("modes: " .. name .. " reached its end date and left the page")
+            for _, player in ipairs(dlmp.players()) do
+                local id = player:id()
+                if current[id] == name then
+                    call(mode, "leave", id)
+                    current[id] = nil
+                    to_default(player, name)
+                end
+            end
+        end
+        mode.retired = ended
+    end
+end
+
 dlmp.add_event_handler("resource_start", dlmp.resource_root, function()
     local ok, err = dlmp.register_action(MENU_ACTION, "Menu", MENU_KEY)
     if not ok then
@@ -299,6 +370,7 @@ dlmp.add_event_handler("resource_start", dlmp.resource_root, function()
         assert(dlmp.register_action(MENU_ACTION, "Menu"))
     end
     dlmp.set_timer(REFRESH_MS, 0, function()
+        retire_ended()
         for id in pairs(pages) do
             push(id)
         end
