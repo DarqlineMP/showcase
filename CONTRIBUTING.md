@@ -12,7 +12,8 @@ contract and the rules a mode follows.
 
 ### What the pull request brings
 
-- The mode's folder, `resources/<name>/`, with its `resource.toml`, its scripts and its tests in `tests/`.
+- The mode's folder, `resources/<name>/`, with its `resource.toml`, its scripts and its tests in `tests/`. The name
+  uses lowercase letters, digits, `_` and `-`, and starts with a letter or a digit.
 - A `README.md` in that folder with three sections:
   - **Maintainer**: the GitHub account that answers for the mode and fixes it.
   - **Running**: what to start besides the showcase resources, and any setting the mode needs.
@@ -39,10 +40,14 @@ repository adds an accepted mode to `official`, whose tests cover the moves betw
   the mode off the page and sends its players to Freeroam. A pull request that moves the date extends the trial.
 - A mode also leaves the rotation when its maintainer leaves or when it breaks, such as when its tests fail on a new
   server release and nobody fixes them. The operator then stops it on the official server.
-- A mode that leaves the rotation keeps its source in this repository. Anyone can take over as its maintainer and
-  propose its return with a pull request that fixes it and sets a new `ends` date.
+- A mode that leaves the rotation keeps its source in this repository. A mode whose tests fail on a new server release
+  moves from `resources/` to `retired/<name>/` with the pull request that raises `server-version`, and `official`
+  drops it from its dependencies and tests: CI tests only `resources/`, so the mode no longer blocks the release.
+- Anyone can take over as the maintainer of a mode that left the rotation and propose its return with a pull request
+  that fixes it, moves it back to `resources/` if it was retired, and sets a new `ends` date.
 
 ## Server releases
 
 When a new server release comes out, a pull request raises `server-version`, and every resource must pass its tests on
-that release. The maintainer of a community mode fixes the mode's compatibility problems.
+that release. The maintainer of a community mode fixes the mode's compatibility problems; a mode nobody fixes is
+retired as [the trial](#the-trial) describes.

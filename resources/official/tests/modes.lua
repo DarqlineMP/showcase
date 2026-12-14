@@ -131,8 +131,10 @@ test("a Freeroam player plays the deathmatch and goes back to the place it left"
     w:set_unix_time(JAN_1)
     local carl = join(w, "Carl", "freeroam")
     carl:walk_to(2470.0, -1660.0, 13.3)
+    assert_eq(carl:armor(), 100)
     to_deathmatch(w, carl)
     assert_eq(carl:virtual_world(), DEATHMATCH_WORLD)
+    assert_eq(carl:armor(), 50, "the deathmatch's kit, whatever Freeroam gave")
     assert_eq(card(w, "freeroam"), 0)
     assert_eq(card(w, "deathmatch"), 1)
 
