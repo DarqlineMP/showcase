@@ -40,6 +40,10 @@
   color: rgb(var(--text));
 }
 
+.card .ends {
+  color: rgb(var(--time));
+}
+
 .card footer {
   display: flex;
   align-items: center;
