@@ -1,0 +1,68 @@
+#page {
+  width: calc(1120 * var(--u));
+  max-width: 94vw;
+}
+
+#notice,
+#warning {
+  margin-bottom: calc(16 * var(--u));
+}
+
+#warning {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: calc(16 * var(--u));
+}
+
+.cards {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(calc(320 * var(--u)), 1fr));
+  gap: calc(12 * var(--u));
+}
+
+.card {
+  min-height: calc(230 * var(--u));
+  padding: calc(22 * var(--u)) calc(24 * var(--u));
+}
+
+.card h2 {
+  font-size: calc(30 * var(--u));
+}
+
+.card .about {
+  flex: 1;
+  max-width: 34em;
+  line-height: 1.4;
+}
+
+.card .status {
+  color: rgb(var(--text));
+}
+
+.card footer {
+  display: flex;
+  align-items: center;
+  gap: calc(10 * var(--u));
+  margin-top: calc(14 * var(--u));
+  font-size: calc(16 * var(--u));
+}
+
+.card .players {
+  color: rgb(var(--time));
+  font-variant-numeric: tabular-nums;
+}
+
+.card .go {
+  margin-left: auto;
+  font-weight: 600;
+  color: rgb(var(--accent));
+}
+
+.card:hover .go {
+  color: #fff;
+}
+
+.card.selected .go {
+  color: #fff;
+}

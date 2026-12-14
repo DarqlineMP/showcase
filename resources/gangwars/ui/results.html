@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Gang Wars: results</title>
+<link rel="stylesheet" href="kit.css">
+<link rel="stylesheet" href="style.css">
+<script src="kit.js" defer></script>
+<script src="results.js" defer></script>
+</head>
+<body class="dim">
+<div class="stage">
+  <main class="panel page">
+    <header class="head">
+      <div>
+        <h1 id="title">Results</h1>
+        <p id="reason" class="muted"></p>
+      </div>
+      <div class="actions">
+        <button id="close" class="btn secondary small" type="button">Close</button>
+      </div>
+    </header>
+    <div class="mark"></div>
+    <div class="outcome">
+      <p id="owner"></p>
+      <p id="reputation" class="earned" hidden></p>
+    </div>
+    <h3>Territory</h3>
+    <div id="territory-bar" class="territory"></div>
+    <ul id="territory" class="legend"></ul>
+    <div class="standings scroll">
+      <table id="players" class="grid">
+        <thead>
+          <tr>
+            <th>Player</th><th>Gang</th><th class="num">Attack, s</th><th class="num">Defense, s</th>
+            <th class="num">Kills</th>
+          </tr>
+        </thead>
+        <tbody></tbody>
+      </table>
+    </div>
+    <footer class="buttons foot">
+      <button id="freeroam" class="btn ghost" type="button">Go to Freeroam</button>
+    </footer>
+  </main>
+</div>
+</body>
+</html>

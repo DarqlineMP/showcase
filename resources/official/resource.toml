@@ -1,0 +1,6 @@
+name = "official"
+type = "library"
+
+[server]
+scripts = ["server.lua"]
+dependencies = ["modes", "freeroam", "gangwars"]

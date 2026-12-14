@@ -1,0 +1,49 @@
+# Runs the tests of every resource on the server release named in server-version.
+name: CI
+
+on:
+  push:
+    branches: [main]
+    tags: ["*"]
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  test:
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7
+        with:
+          persist-credentials: false
+
+      - name: Server release
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          version=$(cat server-version)
+          case "$version" in
+            *[!0-9A-Za-z.-]* | "") echo "::error::server-version is not a version: $version"; exit 1 ;;
+          esac
+          release="$RUNNER_TEMP/release"
+          gh release download "v$version" --repo DarqlineMP/server --dir "$release" \
+            --pattern "darqlinemp-server-$version-linux-x86_64.tar.gz" \
+            --pattern "darqlinemp-resources-$version.tar.gz" \
+            --pattern SHA256SUMS
+          (cd "$release" && sha256sum --check --ignore-missing --strict SHA256SUMS)
+          srv="$RUNNER_TEMP/srv"
+          mkdir -p "$srv"
+          tar -xzf "$release/darqlinemp-server-$version-linux-x86_64.tar.gz" -C "$srv" --strip-components=1
+          tar -xzf "$release/darqlinemp-resources-$version.tar.gz" -C "$srv"
+          for r in modes freeroam gangwars official; do cp -r "resources/$r" "$srv/resources/"; done
+          echo "SRV=$srv" >> "$GITHUB_ENV"
+
+      - name: Tests
+        working-directory: ${{ env.SRV }}
+        run: |
+          status=0
+          for r in modes freeroam gangwars official; do
+            ./darqlinemp-server test "$r" || status=1
+          done
+          exit $status

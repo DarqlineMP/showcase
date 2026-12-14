@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Modes</title>
+<link rel="stylesheet" href="kit.css">
+<link rel="stylesheet" href="style.css">
+<script src="kit.js" defer></script>
+<script src="app.js" defer></script>
+</head>
+<body class="dim">
+<div class="stage">
+  <main class="panel" id="page">
+    <header class="head">
+      <div>
+        <h1 id="title">Choose a mode</h1>
+        <p class="muted">To switch modes later, open the menu (F3 by default) and select Change mode.</p>
+      </div>
+      <div class="actions">
+        <button id="close" class="btn secondary small" type="button">Close</button>
+      </div>
+    </header>
+    <div class="mark"></div>
+    <p id="notice" class="notice" hidden></p>
+    <section id="warning" class="notice warn" hidden>
+      <p id="warning-text"></p>
+      <div class="buttons">
+        <button id="confirm" class="btn primary small" type="button">Leave</button>
+        <button id="stay" class="btn secondary small" type="button">Stay</button>
+      </div>
+    </section>
+    <section id="cards" class="cards"></section>
+  </main>
+</div>
+</body>
+</html>

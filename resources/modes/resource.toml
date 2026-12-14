@@ -1,0 +1,9 @@
+name = "modes"
+type = "gamemode"
+
+[server]
+scripts = ["server.lua"]
+exports = ["register", "release", "choose"]
+
+[client]
+files = ["ui/"]

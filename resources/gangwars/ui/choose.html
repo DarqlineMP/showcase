@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Gang Wars: choose a gang</title>
+<link rel="stylesheet" href="kit.css">
+<link rel="stylesheet" href="style.css">
+<script src="kit.js" defer></script>
+<script src="choose.js" defer></script>
+</head>
+<body class="dim">
+<div class="stage">
+  <main class="panel page wide">
+    <header class="head">
+      <div>
+        <h1>Choose your gang</h1>
+        <p id="season" class="muted">Gang Wars</p>
+      </div>
+      <div class="actions buttons">
+        <button id="rules-toggle" class="btn secondary small" type="button">Rules</button>
+        <button id="modes" class="btn ghost small" type="button">Change mode</button>
+      </div>
+    </header>
+    <div class="mark"></div>
+    <div id="body" class="split">
+      <section id="gangs" class="gangs"></section>
+      <aside id="rules" class="rules scroll fade" hidden>
+        <h3>How a season works</h3>
+        <ul>
+          <li>Stand in a zone of another gang next to one of yours and start the capture from the gang screen (the Menu
+            key). Its gang has 60 seconds to get there; 1 against 1 is enough. The zone of a gang's house cannot be
+            attacked.</li>
+          <li>A capture by holding: outnumber the defenders in the zone to fill the capture bar; outnumbered attackers
+            lose ground, and with even numbers the bar stands still. Attackers win when the bar fills. If attackers are
+            still inside when the five minutes run out, the fight goes into overtime until the bar fills or the last
+            attacker leaves.</li>
+          <li>A capture by kills runs the whole five minutes: kills count where the killer or the killed stands in the
+            zone, and the attackers take it with 5 kills or more and more kills than the defenders.</li>
+          <li>The dead respawn in their house and drive back. Your gang's Burrito refills your ammo; take it with
+            you.</li>
+          <li>A capture gives the gang 3 points, a defense 1. The season ends on Monday at 00:00 Moscow time; fights
+            already under way count toward it. Most points wins. Ties go to the gang with more zones. If both are tied,
+            it's a draw.</li>
+          <li>A gang that holds every zone but the other houses wins the season at once.</li>
+          <li>When a season ends, the zones and treasuries start over, and everybody picks a gang again.</li>
+          <li>Your gang stays yours for the season; a switch to another gang waits a day from your last pick. A gang with
+            two players more than the smallest one takes no newcomers.</li>
+        </ul>
+      </aside>
+    </div>
+  </main>
+</div>
+</body>
+</html>

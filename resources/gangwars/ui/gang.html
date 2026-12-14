@@ -1,0 +1,80 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Gang Wars: your gang</title>
+<link rel="stylesheet" href="kit.css">
+<link rel="stylesheet" href="style.css">
+<script src="kit.js" defer></script>
+<script src="gang.js" defer></script>
+</head>
+<body class="dim">
+<div class="stage">
+  <main class="panel page wide">
+    <header class="head">
+      <div>
+        <h1 id="name">Gang Wars</h1>
+        <p id="season-left" class="muted"></p>
+      </div>
+      <div class="actions">
+        <button id="close" class="btn secondary small" type="button">Back to the game</button>
+      </div>
+    </header>
+    <div class="mark"></div>
+    <div class="columns">
+      <section>
+        <h3>Capture</h3>
+        <div id="fight-box" class="fight" hidden>
+          <p id="fight-title" class="fight-title"></p>
+          <p id="fight-how" class="muted"></p>
+          <div id="kills" class="kills" hidden>
+            <span id="kills-attack"></span><span class="muted">:</span><span id="kills-defense"></span>
+          </div>
+          <p id="fight-time" class="fight-time"></p>
+        </div>
+        <div id="idle">
+          <p id="idle-text">No fight is under way.</p>
+          <p id="reason" class="muted small"></p>
+          <div class="buttons start">
+            <button id="capture-hold" class="btn primary" type="button" hidden>Capture by holding</button>
+            <button id="capture-kills" class="btn secondary" type="button" hidden>Capture by kills</button>
+          </div>
+        </div>
+        <div id="support" class="notice support" hidden>
+          <p id="support-text"></p>
+          <p id="support-votes" class="muted small"></p>
+          <div class="buttons">
+            <button id="vote-arsenal" class="btn secondary small" type="button">Arsenal</button>
+            <button id="vote-none" class="btn secondary small" type="button">No support</button>
+          </div>
+        </div>
+      </section>
+      <section>
+        <h3 id="season-title">Season</h3>
+        <table id="score" class="grid">
+          <thead>
+            <tr>
+              <th>Gang</th><th class="num">Players</th><th class="num">Zones</th><th class="num">Points</th>
+              <th class="num">Treasury</th><th class="num">Arsenal</th>
+            </tr>
+          </thead>
+          <tbody></tbody>
+        </table>
+      </section>
+    </div>
+    <section class="standing">
+      <div class="rank">
+        <h2 id="rank"></h2>
+        <p id="reputation" class="muted small"></p>
+        <div id="rep-bar" class="progress"><i></i></div>
+      </div>
+      <dl id="stats" class="stats"></dl>
+    </section>
+    <footer class="buttons foot">
+      <button id="change" class="btn secondary" type="button">Change gang</button>
+      <button id="modes" class="btn ghost" type="button">Change mode</button>
+    </footer>
+  </main>
+</div>
+</body>
+</html>

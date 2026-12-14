@@ -1,0 +1,17 @@
+name = "gangwars"
+type = "gamemode"
+
+[server]
+scripts = ["server.lua"]
+dependencies = ["accounts", "modes"]
+exports = ["admit", "enter", "leave", "card", "leave_warning", "menu", "gang_of", "owner", "fight", "season_info"]
+
+[client]
+files = ["ui/"]
+
+[storage.migrations]
+sqlite = [
+    "migrations/sqlite/001_territories.sql",
+    "migrations/sqlite/002_profiles.sql",
+    "migrations/sqlite/003_season.sql",
+]

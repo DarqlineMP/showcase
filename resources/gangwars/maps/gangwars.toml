@@ -1,0 +1,2102 @@
+saved_at = 1797074969
+version = 1
+
+[[gang_zone]]
+alpha = 128
+color = 1619929
+id = "gz_aztec_01"
+interior = 0
+max = [1795.6, -1496.5]
+min = [1650.0, -1642.0]
+name = "Aztecas 01"
+
+[gang_zone.attrs]
+gang = "aztec"
+
+[[gang_zone]]
+alpha = 128
+color = 1619929
+id = "gz_aztec_02"
+interior = 0
+max = [1941.1, -1496.5]
+min = [1795.6, -1642.0]
+name = "Aztecas 02"
+
+[gang_zone.attrs]
+gang = "aztec"
+
+[[gang_zone]]
+alpha = 128
+color = 1619929
+id = "gz_aztec_03"
+interior = 0
+max = [1795.6, -1642.0]
+min = [1650.0, -1787.5]
+name = "Aztecas 03"
+
+[gang_zone.attrs]
+gang = "aztec"
+
+[[gang_zone]]
+alpha = 128
+color = 1619929
+id = "gz_aztec_04"
+interior = 0
+max = [1941.1, -1642.0]
+min = [1795.6, -1787.5]
+name = "Aztecas 04"
+
+[gang_zone.attrs]
+gang = "aztec"
+
+[[gang_zone]]
+alpha = 128
+color = 1619929
+id = "gz_aztec_05"
+interior = 0
+max = [2086.7, -1642.0]
+min = [1941.1, -1787.5]
+name = "Aztecas 05"
+
+[gang_zone.attrs]
+gang = "aztec"
+
+[[gang_zone]]
+alpha = 128
+color = 1619929
+id = "gz_aztec_06"
+interior = 0
+max = [1795.6, -1787.5]
+min = [1650.0, -1933.0]
+name = "Aztecas 06"
+
+[gang_zone.attrs]
+gang = "aztec"
+
+[[gang_zone]]
+alpha = 128
+color = 1619929
+id = "gz_aztec_07"
+interior = 0
+max = [1941.1, -1787.5]
+min = [1795.6, -1933.0]
+name = "Aztecas 07"
+
+[gang_zone.attrs]
+gang = "aztec"
+
+[[gang_zone]]
+alpha = 128
+color = 1619929
+id = "gz_aztec_08"
+interior = 0
+max = [2086.7, -1787.5]
+min = [1941.1, -1933.0]
+name = "Aztecas 08"
+
+[gang_zone.attrs]
+gang = "aztec"
+
+[[gang_zone]]
+alpha = 128
+color = 1619929
+id = "gz_aztec_09"
+interior = 0
+max = [2232.2, -1787.5]
+min = [2086.7, -1933.0]
+name = "Aztecas 09"
+
+[gang_zone.attrs]
+gang = "aztec"
+
+[[gang_zone]]
+alpha = 128
+color = 1619929
+id = "gz_aztec_10"
+interior = 0
+max = [1795.6, -1933.0]
+min = [1650.0, -2078.5]
+name = "Aztecas 10"
+
+[gang_zone.attrs]
+gang = "aztec"
+
+[[gang_zone]]
+alpha = 128
+color = 1619929
+id = "gz_aztec_11"
+interior = 0
+max = [1941.1, -1933.0]
+min = [1795.6, -2078.5]
+name = "Aztecas 11"
+
+[gang_zone.attrs]
+gang = "aztec"
+
+[[gang_zone]]
+alpha = 128
+color = 1619929
+id = "gz_aztec_12"
+interior = 0
+max = [2086.7, -1933.0]
+min = [1941.1, -2078.5]
+name = "Aztecas 12"
+
+[gang_zone.attrs]
+gang = "aztec"
+
+[[gang_zone]]
+alpha = 128
+color = 1619929
+id = "gz_aztec_13"
+interior = 0
+max = [2232.2, -1933.0]
+min = [2086.7, -2078.5]
+name = "Aztecas 13"
+
+[gang_zone.attrs]
+gang = "aztec"
+
+[[gang_zone]]
+alpha = 128
+color = 1619929
+id = "gz_aztec_14"
+interior = 0
+max = [1941.1, -2078.5]
+min = [1795.6, -2224.0]
+name = "Aztecas 14"
+
+[gang_zone.attrs]
+gang = "aztec"
+
+[[gang_zone]]
+alpha = 128
+color = 1619929
+id = "gz_aztec_15"
+interior = 0
+max = [2086.7, -2078.5]
+min = [1941.1, -2224.0]
+name = "Aztecas 15"
+
+[gang_zone.attrs]
+gang = "aztec"
+
+[[gang_zone]]
+alpha = 128
+color = 1619929
+id = "gz_aztec_16"
+interior = 0
+max = [2232.2, -2078.5]
+min = [2086.7, -2224.0]
+name = "Aztecas 16"
+
+[gang_zone.attrs]
+gang = "aztec"
+
+[[gang_zone]]
+alpha = 128
+color = 1619929
+id = "gz_aztec_17"
+interior = 0
+max = [2377.8, -2078.5]
+min = [2232.2, -2224.0]
+name = "Aztecas 17"
+
+[gang_zone.attrs]
+gang = "aztec"
+
+[[gang_zone]]
+alpha = 200
+color = 1619929
+id = "gz_aztec_spawn"
+interior = 0
+max = [1795.6, -2078.5]
+min = [1650.0, -2224.0]
+name = "Aztecas spawn"
+
+[gang_zone.attrs]
+gang = "aztec"
+spawn = 1
+
+[[gang_zone]]
+alpha = 128
+color = 9322421
+id = "gz_ballas_01"
+interior = 0
+max = [1795.6, -1060.0]
+min = [1650.0, -1205.5]
+name = "Ballas 01"
+
+[gang_zone.attrs]
+gang = "ballas"
+
+[[gang_zone]]
+alpha = 128
+color = 9322421
+id = "gz_ballas_02"
+interior = 0
+max = [1941.1, -1060.0]
+min = [1795.6, -1205.5]
+name = "Ballas 02"
+
+[gang_zone.attrs]
+gang = "ballas"
+
+[[gang_zone]]
+alpha = 128
+color = 9322421
+id = "gz_ballas_03"
+interior = 0
+max = [2232.2, -1060.0]
+min = [2086.7, -1205.5]
+name = "Ballas 03"
+
+[gang_zone.attrs]
+gang = "ballas"
+
+[[gang_zone]]
+alpha = 128
+color = 9322421
+id = "gz_ballas_04"
+interior = 0
+max = [2377.8, -1060.0]
+min = [2232.2, -1205.5]
+name = "Ballas 04"
+
+[gang_zone.attrs]
+gang = "ballas"
+
+[[gang_zone]]
+alpha = 128
+color = 9322421
+id = "gz_ballas_05"
+interior = 0
+max = [2523.3, -1060.0]
+min = [2377.8, -1205.5]
+name = "Ballas 05"
+
+[gang_zone.attrs]
+gang = "ballas"
+
+[[gang_zone]]
+alpha = 128
+color = 9322421
+id = "gz_ballas_06"
+interior = 0
+max = [1795.6, -1205.5]
+min = [1650.0, -1351.0]
+name = "Ballas 06"
+
+[gang_zone.attrs]
+gang = "ballas"
+
+[[gang_zone]]
+alpha = 128
+color = 9322421
+id = "gz_ballas_07"
+interior = 0
+max = [1941.1, -1205.5]
+min = [1795.6, -1351.0]
+name = "Ballas 07"
+
+[gang_zone.attrs]
+gang = "ballas"
+
+[[gang_zone]]
+alpha = 128
+color = 9322421
+id = "gz_ballas_08"
+interior = 0
+max = [2086.7, -1205.5]
+min = [1941.1, -1351.0]
+name = "Ballas 08"
+
+[gang_zone.attrs]
+gang = "ballas"
+
+[[gang_zone]]
+alpha = 128
+color = 9322421
+id = "gz_ballas_09"
+interior = 0
+max = [2232.2, -1205.5]
+min = [2086.7, -1351.0]
+name = "Ballas 09"
+
+[gang_zone.attrs]
+gang = "ballas"
+
+[[gang_zone]]
+alpha = 128
+color = 9322421
+id = "gz_ballas_10"
+interior = 0
+max = [2377.8, -1205.5]
+min = [2232.2, -1351.0]
+name = "Ballas 10"
+
+[gang_zone.attrs]
+gang = "ballas"
+
+[[gang_zone]]
+alpha = 128
+color = 9322421
+id = "gz_ballas_11"
+interior = 0
+max = [2523.3, -1205.5]
+min = [2377.8, -1351.0]
+name = "Ballas 11"
+
+[gang_zone.attrs]
+gang = "ballas"
+
+[[gang_zone]]
+alpha = 128
+color = 9322421
+id = "gz_ballas_12"
+interior = 0
+max = [1795.6, -1351.0]
+min = [1650.0, -1496.5]
+name = "Ballas 12"
+
+[gang_zone.attrs]
+gang = "ballas"
+
+[[gang_zone]]
+alpha = 128
+color = 9322421
+id = "gz_ballas_13"
+interior = 0
+max = [1941.1, -1351.0]
+min = [1795.6, -1496.5]
+name = "Ballas 13"
+
+[gang_zone.attrs]
+gang = "ballas"
+
+[[gang_zone]]
+alpha = 128
+color = 9322421
+id = "gz_ballas_14"
+interior = 0
+max = [2086.7, -1351.0]
+min = [1941.1, -1496.5]
+name = "Ballas 14"
+
+[gang_zone.attrs]
+gang = "ballas"
+
+[[gang_zone]]
+alpha = 128
+color = 9322421
+id = "gz_ballas_15"
+interior = 0
+max = [2232.2, -1351.0]
+min = [2086.7, -1496.5]
+name = "Ballas 15"
+
+[gang_zone.attrs]
+gang = "ballas"
+
+[[gang_zone]]
+alpha = 128
+color = 9322421
+id = "gz_ballas_16"
+interior = 0
+max = [2377.8, -1351.0]
+min = [2232.2, -1496.5]
+name = "Ballas 16"
+
+[gang_zone.attrs]
+gang = "ballas"
+
+[[gang_zone]]
+alpha = 128
+color = 9322421
+id = "gz_ballas_17"
+interior = 0
+max = [2086.7, -1496.5]
+min = [1941.1, -1642.0]
+name = "Ballas 17"
+
+[gang_zone.attrs]
+gang = "ballas"
+
+[[gang_zone]]
+alpha = 200
+color = 9322421
+id = "gz_ballas_spawn"
+interior = 0
+max = [2086.7, -1060.0]
+min = [1941.1, -1205.5]
+name = "Ballas spawn"
+
+[gang_zone.attrs]
+gang = "ballas"
+spawn = 1
+
+[[gang_zone]]
+alpha = 128
+color = 2073418
+id = "gz_grove_01"
+interior = 0
+max = [2523.3, -1351.0]
+min = [2377.8, -1496.5]
+name = "Grove 01"
+
+[gang_zone.attrs]
+gang = "grove"
+
+[[gang_zone]]
+alpha = 128
+color = 2073418
+id = "gz_grove_02"
+interior = 0
+max = [2232.2, -1496.5]
+min = [2086.7, -1642.0]
+name = "Grove 02"
+
+[gang_zone.attrs]
+gang = "grove"
+
+[[gang_zone]]
+alpha = 128
+color = 2073418
+id = "gz_grove_03"
+interior = 0
+max = [2377.8, -1496.5]
+min = [2232.2, -1642.0]
+name = "Grove 03"
+
+[gang_zone.attrs]
+gang = "grove"
+
+[[gang_zone]]
+alpha = 128
+color = 2073418
+id = "gz_grove_04"
+interior = 0
+max = [2523.3, -1496.5]
+min = [2377.8, -1642.0]
+name = "Grove 04"
+
+[gang_zone.attrs]
+gang = "grove"
+
+[[gang_zone]]
+alpha = 128
+color = 2073418
+id = "gz_grove_05"
+interior = 0
+max = [2668.9, -1496.5]
+min = [2523.3, -1642.0]
+name = "Grove 05"
+
+[gang_zone.attrs]
+gang = "grove"
+
+[[gang_zone]]
+alpha = 128
+color = 2073418
+id = "gz_grove_06"
+interior = 0
+max = [2232.2, -1642.0]
+min = [2086.7, -1787.5]
+name = "Grove 06"
+
+[gang_zone.attrs]
+gang = "grove"
+
+[[gang_zone]]
+alpha = 128
+color = 2073418
+id = "gz_grove_07"
+interior = 0
+max = [2377.8, -1642.0]
+min = [2232.2, -1787.5]
+name = "Grove 07"
+
+[gang_zone.attrs]
+gang = "grove"
+
+[[gang_zone]]
+alpha = 128
+color = 2073418
+id = "gz_grove_08"
+interior = 0
+max = [2668.9, -1642.0]
+min = [2523.3, -1787.5]
+name = "Grove 08"
+
+[gang_zone.attrs]
+gang = "grove"
+
+[[gang_zone]]
+alpha = 128
+color = 2073418
+id = "gz_grove_09"
+interior = 0
+max = [2377.8, -1787.5]
+min = [2232.2, -1933.0]
+name = "Grove 09"
+
+[gang_zone.attrs]
+gang = "grove"
+
+[[gang_zone]]
+alpha = 128
+color = 2073418
+id = "gz_grove_10"
+interior = 0
+max = [2523.3, -1787.5]
+min = [2377.8, -1933.0]
+name = "Grove 10"
+
+[gang_zone.attrs]
+gang = "grove"
+
+[[gang_zone]]
+alpha = 128
+color = 2073418
+id = "gz_grove_11"
+interior = 0
+max = [2668.9, -1787.5]
+min = [2523.3, -1933.0]
+name = "Grove 11"
+
+[gang_zone.attrs]
+gang = "grove"
+
+[[gang_zone]]
+alpha = 128
+color = 2073418
+id = "gz_grove_12"
+interior = 0
+max = [2377.8, -1933.0]
+min = [2232.2, -2078.5]
+name = "Grove 12"
+
+[gang_zone.attrs]
+gang = "grove"
+
+[[gang_zone]]
+alpha = 128
+color = 2073418
+id = "gz_grove_13"
+interior = 0
+max = [2523.3, -1933.0]
+min = [2377.8, -2078.5]
+name = "Grove 13"
+
+[gang_zone.attrs]
+gang = "grove"
+
+[[gang_zone]]
+alpha = 128
+color = 2073418
+id = "gz_grove_14"
+interior = 0
+max = [2668.9, -1933.0]
+min = [2523.3, -2078.5]
+name = "Grove 14"
+
+[gang_zone.attrs]
+gang = "grove"
+
+[[gang_zone]]
+alpha = 128
+color = 2073418
+id = "gz_grove_15"
+interior = 0
+max = [2523.3, -2078.5]
+min = [2377.8, -2224.0]
+name = "Grove 15"
+
+[gang_zone.attrs]
+gang = "grove"
+
+[[gang_zone]]
+alpha = 128
+color = 2073418
+id = "gz_grove_16"
+interior = 0
+max = [2668.9, -2078.5]
+min = [2523.3, -2224.0]
+name = "Grove 16"
+
+[gang_zone.attrs]
+gang = "grove"
+
+[[gang_zone]]
+alpha = 128
+color = 2073418
+id = "gz_grove_17"
+interior = 0
+max = [2814.4, -2078.5]
+min = [2668.9, -2224.0]
+name = "Grove 17"
+
+[gang_zone.attrs]
+gang = "grove"
+
+[[gang_zone]]
+alpha = 200
+color = 2073418
+id = "gz_grove_spawn"
+interior = 0
+max = [2523.3, -1642.0]
+min = [2377.8, -1787.5]
+name = "Grove spawn"
+
+[gang_zone.attrs]
+gang = "grove"
+spawn = 1
+
+[[gang_zone]]
+alpha = 128
+color = 15909632
+id = "gz_vagos_01"
+interior = 0
+max = [2668.9, -1060.0]
+min = [2523.3, -1205.5]
+name = "Vagos 01"
+
+[gang_zone.attrs]
+gang = "vagos"
+
+[[gang_zone]]
+alpha = 128
+color = 15909632
+id = "gz_vagos_02"
+interior = 0
+max = [2814.4, -1060.0]
+min = [2668.9, -1205.5]
+name = "Vagos 02"
+
+[gang_zone.attrs]
+gang = "vagos"
+
+[[gang_zone]]
+alpha = 128
+color = 15909632
+id = "gz_vagos_03"
+interior = 0
+max = [2960.0, -1060.0]
+min = [2814.4, -1205.5]
+name = "Vagos 03"
+
+[gang_zone.attrs]
+gang = "vagos"
+
+[[gang_zone]]
+alpha = 128
+color = 15909632
+id = "gz_vagos_04"
+interior = 0
+max = [2668.9, -1205.5]
+min = [2523.3, -1351.0]
+name = "Vagos 04"
+
+[gang_zone.attrs]
+gang = "vagos"
+
+[[gang_zone]]
+alpha = 128
+color = 15909632
+id = "gz_vagos_05"
+interior = 0
+max = [2814.4, -1205.5]
+min = [2668.9, -1351.0]
+name = "Vagos 05"
+
+[gang_zone.attrs]
+gang = "vagos"
+
+[[gang_zone]]
+alpha = 128
+color = 15909632
+id = "gz_vagos_06"
+interior = 0
+max = [2960.0, -1205.5]
+min = [2814.4, -1351.0]
+name = "Vagos 06"
+
+[gang_zone.attrs]
+gang = "vagos"
+
+[[gang_zone]]
+alpha = 128
+color = 15909632
+id = "gz_vagos_07"
+interior = 0
+max = [2668.9, -1351.0]
+min = [2523.3, -1496.5]
+name = "Vagos 07"
+
+[gang_zone.attrs]
+gang = "vagos"
+
+[[gang_zone]]
+alpha = 128
+color = 15909632
+id = "gz_vagos_08"
+interior = 0
+max = [2814.4, -1351.0]
+min = [2668.9, -1496.5]
+name = "Vagos 08"
+
+[gang_zone.attrs]
+gang = "vagos"
+
+[[gang_zone]]
+alpha = 128
+color = 15909632
+id = "gz_vagos_09"
+interior = 0
+max = [2960.0, -1351.0]
+min = [2814.4, -1496.5]
+name = "Vagos 09"
+
+[gang_zone.attrs]
+gang = "vagos"
+
+[[gang_zone]]
+alpha = 128
+color = 15909632
+id = "gz_vagos_10"
+interior = 0
+max = [2960.0, -1496.5]
+min = [2814.4, -1642.0]
+name = "Vagos 10"
+
+[gang_zone.attrs]
+gang = "vagos"
+
+[[gang_zone]]
+alpha = 128
+color = 15909632
+id = "gz_vagos_11"
+interior = 0
+max = [2814.4, -1642.0]
+min = [2668.9, -1787.5]
+name = "Vagos 11"
+
+[gang_zone.attrs]
+gang = "vagos"
+
+[[gang_zone]]
+alpha = 128
+color = 15909632
+id = "gz_vagos_12"
+interior = 0
+max = [2960.0, -1642.0]
+min = [2814.4, -1787.5]
+name = "Vagos 12"
+
+[gang_zone.attrs]
+gang = "vagos"
+
+[[gang_zone]]
+alpha = 128
+color = 15909632
+id = "gz_vagos_13"
+interior = 0
+max = [2814.4, -1787.5]
+min = [2668.9, -1933.0]
+name = "Vagos 13"
+
+[gang_zone.attrs]
+gang = "vagos"
+
+[[gang_zone]]
+alpha = 128
+color = 15909632
+id = "gz_vagos_14"
+interior = 0
+max = [2960.0, -1787.5]
+min = [2814.4, -1933.0]
+name = "Vagos 14"
+
+[gang_zone.attrs]
+gang = "vagos"
+
+[[gang_zone]]
+alpha = 128
+color = 15909632
+id = "gz_vagos_15"
+interior = 0
+max = [2814.4, -1933.0]
+min = [2668.9, -2078.5]
+name = "Vagos 15"
+
+[gang_zone.attrs]
+gang = "vagos"
+
+[[gang_zone]]
+alpha = 128
+color = 15909632
+id = "gz_vagos_16"
+interior = 0
+max = [2960.0, -1933.0]
+min = [2814.4, -2078.5]
+name = "Vagos 16"
+
+[gang_zone.attrs]
+gang = "vagos"
+
+[[gang_zone]]
+alpha = 128
+color = 15909632
+id = "gz_vagos_17"
+interior = 0
+max = [2960.0, -2078.5]
+min = [2814.4, -2224.0]
+name = "Vagos 17"
+
+[gang_zone.attrs]
+gang = "vagos"
+
+[[gang_zone]]
+alpha = 200
+color = 15909632
+id = "gz_vagos_spawn"
+interior = 0
+max = [2814.4, -1496.5]
+min = [2668.9, -1642.0]
+name = "Vagos spawn"
+
+[gang_zone.attrs]
+gang = "vagos"
+spawn = 1
+
+[[object]]
+id = "o111"
+interior = 0
+model = 1230
+pos = [2007.0, -1115.7394, 26.5418]
+rot = [0.0, 0.0, 0.0]
+
+[[object]]
+id = "o112"
+interior = 0
+model = 1230
+pos = [2007.0, -1116.4568, 26.5418]
+rot = [0.0, 0.0, 0.0]
+
+[[object]]
+id = "o113"
+interior = 0
+model = 1230
+pos = [2006.9883, -1115.0347, 26.5418]
+rot = [0.0, 0.0, 0.0]
+
+[[object]]
+id = "o116"
+interior = 0
+model = 946
+pos = [2014.5555, -1112.0, 27.406]
+rot = [0.0, 0.0, 90.0]
+
+[[object]]
+id = "o119"
+interior = 0
+model = 1721
+pos = [2002.6471, -1114.4873, 26.1382]
+rot = [0.0, 0.0, -165.0]
+
+[[object]]
+id = "o120"
+interior = 0
+model = 1721
+pos = [2003.6885, -1114.5529, 26.1382]
+rot = [0.0, 0.0, 165.0]
+
+[[object]]
+id = "o121"
+interior = 0
+model = 2042
+pos = [2006.0842, -1116.535, 26.205]
+rot = [0.0, 0.0, 0.0]
+
+[[object]]
+id = "o122"
+interior = 0
+model = 2041
+pos = [2005.9774, -1115.9645, 26.3299]
+rot = [0.0, 0.0, 0.0]
+
+[[object]]
+id = "o123"
+interior = 0
+model = 2043
+pos = [2006.1273, -1115.4044, 26.229]
+rot = [0.0, 0.0, 60.0]
+
+[[object]]
+id = "o127"
+interior = 0
+model = 355
+pos = [2005.4513, -1116.0, 26.1023]
+rot = [84.2089, -74.6737, 179.6722]
+
+[[object]]
+id = "o130"
+interior = 0
+model = 2358
+pos = [2493.0, -1693.2706, 13.8822]
+rot = [0.0, 0.0, 0.0]
+
+[[object]]
+id = "o131"
+interior = 0
+model = 2359
+pos = [2492.0, -1693.3013, 13.9759]
+rot = [0.0, 0.0, 0.0]
+
+[[object]]
+id = "o132"
+interior = 0
+model = 2042
+pos = [2493.0771, -1692.5647, 13.8456]
+rot = [0.0, 0.0, 0.0]
+
+[[object]]
+id = "o133"
+interior = 0
+model = 2043
+pos = [2492.3508, -1692.6475, 13.8696]
+rot = [0.0, 0.0, 45.0]
+
+[[object]]
+id = "o134"
+interior = 0
+model = 2039
+pos = [2492.9778, -1693.231, 14.0639]
+rot = [0.0, 0.0, 0.0]
+
+[[object]]
+id = "o135"
+interior = 0
+model = 2041
+pos = [2492.032, -1692.7585, 13.9706]
+rot = [0.0, 0.0, -120.0]
+
+[[object]]
+id = "o136"
+interior = 0
+model = 348
+pos = [2492.4839, -1692.4127, 13.7566]
+rot = [89.9657, 0.0, 30.0]
+
+[[object]]
+id = "o138"
+interior = 0
+model = 1222
+pos = [2514.0, -1656.0, 13.3261]
+rot = [0.0, 0.0, 0.0]
+
+[[object]]
+id = "o139"
+interior = 0
+model = 1217
+pos = [2514.9736, -1656.5912, 13.3413]
+rot = [0.0, 0.0, 0.0]
+
+[[object]]
+id = "o141"
+interior = 0
+model = 1757
+pos = [2491.0, -1693.108, 13.7602]
+rot = [0.0, 0.0, 180.0]
+
+[[object]]
+id = "o142"
+interior = 0
+model = 1544
+pos = [2491.4453, -1692.8557, 13.702]
+rot = [0.0, 0.0, 0.0]
+
+[[object]]
+id = "o147"
+interior = 0
+model = 1372
+pos = [2478.676, -1692.265, 12.6851]
+rot = [0.0, 0.0, -95.882]
+
+[[object]]
+id = "o148"
+interior = 0
+model = 1230
+pos = [2494.6145, -1643.0, 13.1994]
+rot = [0.0, 0.0, -45.0]
+
+[[object]]
+id = "o149"
+interior = 0
+model = 1230
+pos = [2495.6091, -1642.636, 13.1994]
+rot = [0.0, 0.0, -30.0]
+
+[[object]]
+id = "o150"
+interior = 0
+model = 1230
+pos = [2495.3477, -1643.6492, 13.1994]
+rot = [0.0, 0.0, -30.0]
+
+[[object]]
+id = "o151"
+interior = 0
+model = 1230
+pos = [2502.0, -1643.0, 13.1994]
+rot = [-89.9657, 0.0, 120.0]
+
+[[object]]
+id = "o152"
+interior = 0
+model = 2359
+pos = [2768.4626, -1628.5605, 11.3822]
+rot = [0.0, 0.0, 0.0]
+
+[[object]]
+id = "o153"
+interior = 0
+model = 2042
+pos = [2768.2563, -1627.9659, 11.2519]
+rot = [0.0, 0.0, 45.0]
+
+[[object]]
+id = "o155"
+interior = 0
+model = 2358
+pos = [1687.9805, -2098.0969, 12.9509]
+rot = [0.0, 0.0, 0.0]
+
+[[object]]
+id = "o156"
+interior = 0
+model = 2358
+pos = [1688.683, -2098.0962, 12.9509]
+rot = [0.0, 0.0, 0.0]
+
+[[object]]
+id = "o157"
+interior = 0
+model = 2359
+pos = [1688.4707, -2098.0447, 13.2889]
+rot = [0.0, 0.0, 0.0]
+
+[[object]]
+id = "o158"
+interior = 0
+model = 2042
+pos = [1688.0928, -2098.749, 12.9143]
+rot = [0.0, 0.0, -45.0]
+
+[[object]]
+id = "o161"
+interior = 0
+model = 2042
+pos = [1688.6882, -2098.6543, 12.9143]
+rot = [0.0, 0.0, -75.0]
+
+[[object]]
+id = "o162"
+interior = 0
+model = 2040
+pos = [1689.1542, -2098.062, 12.9455]
+rot = [0.0, 0.0, 0.0]
+
+[[object]]
+id = "o163"
+interior = 0
+model = 2040
+pos = [1689.3549, -2098.063, 12.9455]
+rot = [0.0, 0.0, 0.0]
+
+[[object]]
+id = "o164"
+interior = 0
+model = 355
+pos = [1687.0, -2097.9045, 13.0843]
+rot = [-15.0, -75.0, 0.0]
+
+[[object]]
+id = "o165"
+interior = 0
+model = 947
+pos = [1687.0, -2082.3042, 14.7498]
+rot = [0.0, 0.0, 90.0]
+
+[[object]]
+id = "o167"
+interior = 0
+model = 2114
+pos = [1687.0, -2082.0, 12.6932]
+rot = [0.0, 0.0, 0.0]
+
+[[object]]
+id = "o168"
+interior = 0
+model = 2114
+pos = [2534.0, -1667.0, 14.3162]
+rot = [0.0, 0.0, 0.0]
+
+[[object]]
+id = "o170"
+interior = 0
+model = 2114
+pos = [2310.0, -1544.0, 24.536]
+rot = [0.0, 0.0, 0.0]
+
+[[object]]
+id = "o172"
+interior = 0
+model = 2114
+pos = [2309.6931, -1543.7377, 24.5145]
+rot = [0.0, 0.0, 0.0]
+
+[[object]]
+id = "o173"
+interior = 0
+model = 2114
+pos = [2299.2854, -1544.332, 26.0213]
+rot = [0.0, 0.0, 0.0]
+
+[[object]]
+id = "o174"
+interior = 0
+model = 2114
+pos = [2299.4927, -1543.8833, 26.0213]
+rot = [0.0, 0.0, 0.0]
+
+[[object]]
+id = "o175"
+interior = 0
+model = 2114
+pos = [2014.4801, -1111.2994, 25.3494]
+rot = [0.0, 0.0, 0.0]
+
+[[pickup]]
+behavior = "static"
+highlight = false
+id = "exit_aztec"
+interior = 6
+model = 1318
+name = "Aztec exit"
+pos = [2196.79, -1204.35, 1049.05]
+respawn_delay = 0
+scale = 0.4
+
+[pickup.attrs]
+door = "exit"
+gang = "aztec"
+
+[[pickup]]
+behavior = "static"
+highlight = false
+id = "exit_ballas"
+interior = 5
+model = 1318
+name = "Ballas exit"
+pos = [318.57, 1115.21, 1083.98]
+respawn_delay = 0
+scale = 0.4
+
+[pickup.attrs]
+door = "exit"
+gang = "ballas"
+
+[[pickup]]
+behavior = "static"
+highlight = false
+id = "exit_grove"
+interior = 3
+model = 1318
+name = "Grove exit"
+pos = [2496.05, -1692.73, 1014.75]
+respawn_delay = 0
+scale = 0.4
+
+[pickup.attrs]
+door = "exit"
+gang = "grove"
+
+[[pickup]]
+behavior = "static"
+highlight = false
+id = "exit_vagos"
+interior = 8
+model = 1318
+name = "Vagos exit"
+pos = [2807.62, -1174.1, 1025.58]
+respawn_delay = 0
+scale = 0.4
+
+[pickup.attrs]
+door = "exit"
+gang = "vagos"
+
+[[pickup]]
+behavior = "static"
+highlight = false
+id = "k1"
+interior = 0
+model = 1318
+pos = [2495.4856, -1691.1189, 14.3354]
+respawn_delay = 0
+scale = 0.4000000059604645
+
+[pickup.attrs]
+door = "enter"
+gang = "grove"
+
+[[pickup]]
+behavior = "static"
+highlight = false
+id = "k47"
+interior = 0
+model = 1318
+pos = [2000.1277, -1114.2626, 26.5117]
+respawn_delay = 0
+scale = 0.4
+
+[pickup.attrs]
+door = "enter"
+gang = "ballas"
+
+[[pickup]]
+behavior = "static"
+highlight = false
+id = "k70"
+interior = 0
+model = 1318
+pos = [1673.8635, -2122.4109, 13.7019]
+respawn_delay = 0
+scale = 0.4
+
+[pickup.attrs]
+door = "enter"
+gang = "aztec"
+
+[[pickup]]
+behavior = "static"
+highlight = false
+id = "k95"
+interior = 0
+model = 1318
+pos = [2770.7522, -1628.7129, 11.6704]
+respawn_delay = 0
+scale = 0.4
+
+[pickup.attrs]
+door = "enter"
+gang = "vagos"
+
+[[point]]
+heading = 0.0
+id = "armory_aztec"
+interior = 6
+kind = "armory"
+name = "Aztecas armory"
+pos = [2189.4133, -1201.6641, 1049.05]
+
+[point.attrs]
+gang = "aztec"
+
+[[point]]
+heading = 0.0
+id = "armory_ballas"
+interior = 5
+kind = "armory"
+name = "Ballas armory"
+pos = [320.5, 1119.5, 1083.98]
+
+[point.attrs]
+gang = "ballas"
+
+[[point]]
+heading = 0.0
+id = "armory_grove"
+interior = 3
+kind = "armory"
+name = "Grove armory"
+pos = [2493.6, -1694.6, 1014.75]
+
+[point.attrs]
+gang = "grove"
+
+[[point]]
+heading = 0.0
+id = "armory_vagos"
+interior = 8
+kind = "armory"
+name = "Vagos armory"
+pos = [2812.0, -1171.0116, 1025.58]
+
+[point.attrs]
+gang = "vagos"
+
+[[point]]
+heading = 90.0
+id = "sp_aztec_1"
+interior = 6
+kind = "spawn"
+name = "Aztecas spawn 1"
+pos = [2194.79, -1204.35, 1049.05]
+
+[point.attrs]
+gang = "aztec"
+
+[[point]]
+heading = 0.0
+id = "sp_ballas_1"
+interior = 5
+kind = "spawn"
+name = "Ballas spawn 1"
+pos = [318.57, 1118.21, 1083.98]
+
+[point.attrs]
+gang = "ballas"
+
+[[point]]
+heading = -180.0
+id = "sp_grove_1"
+interior = 3
+kind = "spawn"
+name = "Grove spawn 1"
+pos = [2496.05, -1694.5, 1014.75]
+
+[point.attrs]
+gang = "grove"
+
+[[point]]
+heading = 0.0
+id = "sp_vagos_1"
+interior = 8
+kind = "spawn"
+name = "Vagos spawn 1"
+pos = [2807.62, -1171.9, 1025.58]
+
+[point.attrs]
+gang = "vagos"
+
+[[vehicle]]
+colors = [86, 0]
+frozen = false
+health = 1000
+id = "v10"
+interior = 0
+locked = false
+model = 600
+pos = [2474.0, -1697.0, 13.5397]
+respawn_delay = 120
+rot = [0.0, 0.0, 90.0]
+
+[vehicle.attrs]
+gang = "grove"
+
+[[vehicle]]
+colors = [6, 0]
+frozen = false
+health = 1000
+id = "v100"
+interior = 0
+locked = false
+model = 480
+pos = [2770.9998, -1613.4565, 10.6953]
+respawn_delay = 120
+rot = [0.0, 0.0, -90.0]
+
+[vehicle.attrs]
+gang = "vagos"
+
+[[vehicle]]
+colors = [6, 0]
+frozen = false
+health = 1000
+id = "v101"
+interior = 0
+locked = false
+model = 545
+pos = [2771.0, -1617.463, 10.733]
+respawn_delay = 120
+rot = [0.0, 0.0, -90.0]
+
+[vehicle.attrs]
+gang = "vagos"
+
+[[vehicle]]
+colors = [6, 0]
+frozen = false
+health = 1000
+id = "v103"
+interior = 0
+locked = false
+model = 474
+pos = [2796.5117, -1589.2023, 10.826]
+respawn_delay = 120
+rot = [0.0, 0.0, -90.0]
+
+[vehicle.attrs]
+gang = "vagos"
+
+[[vehicle]]
+colors = [6, 0]
+frozen = false
+health = 1000
+id = "v104"
+interior = 0
+locked = false
+model = 474
+pos = [2796.4321, -1584.6732, 10.8259]
+respawn_delay = 120
+rot = [0.0, 0.0, -90.0]
+
+[vehicle.attrs]
+gang = "vagos"
+
+[[vehicle]]
+colors = [6, 0]
+frozen = false
+health = 1000
+id = "v106"
+interior = 0
+locked = false
+model = 491
+pos = [2796.3367, -1580.1746, 10.6822]
+respawn_delay = 120
+rot = [0.0, 0.0, -90.0]
+
+[vehicle.attrs]
+gang = "vagos"
+
+[[vehicle]]
+colors = [6, 0]
+frozen = false
+health = 1000
+id = "v107"
+interior = 0
+locked = false
+model = 535
+pos = [2796.3481, -1575.8783, 10.6894]
+respawn_delay = 120
+rot = [0.0, 0.0, -90.0]
+
+[vehicle.attrs]
+gang = "vagos"
+
+[[vehicle]]
+colors = [6, 0]
+frozen = false
+health = 1000
+id = "v108"
+interior = 0
+locked = false
+model = 466
+pos = [2792.9998, -1622.3431, 10.6637]
+respawn_delay = 120
+rot = [0.0, 0.0, -15.0]
+
+[vehicle.attrs]
+gang = "vagos"
+
+[[vehicle]]
+colors = [6, 0]
+frozen = false
+health = 1000
+id = "v109"
+interior = 0
+locked = false
+model = 466
+pos = [2795.2817, -1614.1619, 10.6637]
+respawn_delay = 120
+rot = [0.0, 0.0, -20.7924]
+
+[vehicle.attrs]
+gang = "vagos"
+
+[[vehicle]]
+colors = [86, 0]
+frozen = false
+health = 1000
+id = "v13"
+interior = 0
+locked = false
+model = 466
+pos = [2488.7275, -1680.856, 13.0477]
+respawn_delay = 120
+rot = [0.0, 0.0, 0.0]
+
+[vehicle.attrs]
+gang = "grove"
+
+[[vehicle]]
+colors = [86, 0]
+frozen = false
+health = 1000
+id = "v15"
+interior = 0
+locked = false
+model = 475
+pos = [2472.6399, -1655.4459, 13.1135]
+respawn_delay = 120
+rot = [0.0, 0.0, 90.0]
+
+[vehicle.attrs]
+gang = "grove"
+
+[[vehicle]]
+colors = [86, 0]
+frozen = false
+health = 1000
+id = "v19"
+interior = 0
+locked = false
+model = 475
+pos = [2480.0, -1655.4717, 13.1276]
+respawn_delay = 120
+rot = [0.0, 0.0, 90.0]
+
+[vehicle.attrs]
+gang = "grove"
+
+[[vehicle]]
+colors = [86, 0]
+frozen = false
+health = 1000
+id = "v21"
+interior = 0
+locked = false
+model = 482
+pos = [2487.2261, -1655.4437, 13.5092]
+respawn_delay = 120
+rot = [0.0, 0.0, 90.0]
+
+[vehicle.attrs]
+gang = "grove"
+
+[[vehicle]]
+colors = [86, 0]
+frozen = false
+health = 1000
+id = "v24"
+interior = 0
+locked = false
+model = 468
+pos = [2501.0, -1657.0, 13.0792]
+respawn_delay = 120
+rot = [0.0, 0.0, 150.0]
+
+[vehicle.attrs]
+gang = "grove"
+
+[[vehicle]]
+colors = [86, 0]
+frozen = false
+health = 1000
+id = "v26"
+interior = 0
+locked = false
+model = 468
+pos = [2502.3923, -1657.8967, 12.9811]
+respawn_delay = 120
+rot = [0.0, 0.0, 150.0]
+
+[vehicle.attrs]
+gang = "grove"
+
+[[vehicle]]
+colors = [86, 0]
+frozen = false
+health = 1000
+id = "v27"
+interior = 0
+locked = false
+model = 480
+pos = [2507.627, -1674.3611, 13.1522]
+respawn_delay = 120
+rot = [0.0, 0.0, -28.0767]
+
+[vehicle.attrs]
+gang = "grove"
+
+[[vehicle]]
+colors = [86, 0]
+frozen = false
+health = 1000
+id = "v28"
+interior = 0
+locked = false
+model = 478
+pos = [2470.199, -1670.7278, 13.2947]
+respawn_delay = 120
+rot = [0.0, 0.0, 11.0016]
+
+[vehicle.attrs]
+gang = "grove"
+
+[[vehicle]]
+colors = [86, 0]
+frozen = false
+health = 1000
+id = "v29"
+interior = 0
+locked = false
+model = 466
+pos = [2492.4436, -1680.7791, 13.0439]
+respawn_delay = 120
+rot = [0.0, 0.0, 0.0]
+
+[vehicle.attrs]
+gang = "grove"
+
+[[vehicle]]
+colors = [86, 0]
+frozen = false
+health = 1000
+id = "v31"
+interior = 0
+locked = false
+model = 492
+pos = [2503.448, -1679.5657, 13.1456]
+respawn_delay = 120
+rot = [0.0, 0.0, -50.1485]
+
+[vehicle.attrs]
+gang = "grove"
+
+[[vehicle]]
+colors = [85, 0]
+frozen = false
+health = 1000
+id = "v33"
+interior = 0
+locked = false
+model = 480
+pos = [2013.2997, -1117.1842, 25.9766]
+respawn_delay = 120
+rot = [0.0, 0.0, 178.024]
+
+[vehicle.attrs]
+gang = "ballas"
+
+[[vehicle]]
+colors = [86, 0]
+frozen = false
+health = 1000
+id = "v4"
+interior = 0
+locked = false
+model = 545
+pos = [2505.7515, -1695.0, 13.1801]
+respawn_delay = 120
+rot = [0.0, 0.0, 0.0]
+
+[vehicle.attrs]
+gang = "grove"
+
+[[vehicle]]
+colors = [85, 0]
+frozen = false
+health = 1000
+id = "v44"
+interior = 0
+locked = false
+model = 412
+pos = [1985.9999, -1132.0, 25.5419]
+respawn_delay = 120
+rot = [0.0, 0.0, -90.0]
+
+[vehicle.attrs]
+gang = "ballas"
+
+[[vehicle]]
+colors = [85, 0]
+frozen = false
+health = 1000
+id = "v45"
+interior = 0
+locked = false
+model = 412
+pos = [1994.9999, -1132.0, 25.4492]
+respawn_delay = 120
+rot = [0.0, 0.0, -90.0]
+
+[vehicle.attrs]
+gang = "ballas"
+
+[[vehicle]]
+colors = [85, 0]
+frozen = false
+health = 1000
+id = "v49"
+interior = 0
+locked = false
+model = 566
+pos = [2007.8132, -1131.9998, 25.0541]
+respawn_delay = 120
+rot = [0.0, 0.0, -90.0]
+
+[vehicle.attrs]
+gang = "ballas"
+
+[[vehicle]]
+colors = [85, 0]
+frozen = false
+health = 1000
+id = "v51"
+interior = 0
+locked = false
+model = 566
+pos = [2019.0, -1131.9999, 24.63]
+respawn_delay = 120
+rot = [0.0, 0.0, -90.0]
+
+[vehicle.attrs]
+gang = "ballas"
+
+[[vehicle]]
+colors = [85, 0]
+frozen = false
+health = 1000
+id = "v53"
+interior = 0
+locked = false
+model = 478
+pos = [1992.0, -1121.0, 26.8817]
+respawn_delay = 120
+rot = [0.0, 0.0, -90.0]
+
+[vehicle.attrs]
+gang = "ballas"
+
+[[vehicle]]
+colors = [85, 0]
+frozen = false
+health = 1000
+id = "v55"
+interior = 0
+locked = false
+model = 468
+pos = [1996.5986, -1116.0618, 26.4501]
+respawn_delay = 120
+rot = [0.0, 0.0, -180.0]
+
+[vehicle.attrs]
+gang = "ballas"
+
+[[vehicle]]
+colors = [85, 0]
+frozen = false
+health = 1000
+id = "v57"
+interior = 0
+locked = false
+model = 468
+pos = [1994.5621, -1116.1235, 26.6739]
+respawn_delay = 120
+rot = [0.0, 0.0, -180.0]
+
+[vehicle.attrs]
+gang = "ballas"
+
+[[vehicle]]
+colors = [85, 0]
+frozen = false
+health = 1000
+id = "v59"
+interior = 0
+locked = false
+model = 482
+pos = [2036.0001, -1132.0, 24.4999]
+respawn_delay = 120
+rot = [0.0, 0.0, -90.0]
+
+[vehicle.attrs]
+gang = "ballas"
+
+[[vehicle]]
+colors = [85, 0]
+frozen = false
+health = 1000
+id = "v61"
+interior = 0
+locked = false
+model = 517
+pos = [2027.4176, -1132.0, 24.3763]
+respawn_delay = 120
+rot = [0.0, 0.0, -90.0]
+
+[vehicle.attrs]
+gang = "ballas"
+
+[[vehicle]]
+colors = [85, 0]
+frozen = false
+health = 1000
+id = "v65"
+interior = 0
+locked = false
+model = 566
+pos = [2051.5413, -1117.9878, 24.7671]
+respawn_delay = 120
+rot = [0.0, 0.0, -180.0]
+
+[vehicle.attrs]
+gang = "ballas"
+
+[[vehicle]]
+colors = [85, 0]
+frozen = false
+health = 1000
+id = "v69"
+interior = 0
+locked = false
+model = 404
+pos = [2003.4956, -1120.2002, 26.4734]
+respawn_delay = 120
+rot = [0.0, 0.0, 180.0]
+
+[vehicle.attrs]
+gang = "ballas"
+
+[[vehicle]]
+colors = [2, 0]
+frozen = false
+health = 1000
+id = "v72"
+interior = 0
+locked = false
+model = 478
+pos = [1663.5062, -2115.5454, 13.5441]
+respawn_delay = 120
+rot = [0.0, 0.0, -90.0]
+
+[vehicle.attrs]
+gang = "aztec"
+
+[[vehicle]]
+colors = [2, 0]
+frozen = false
+health = 1000
+id = "v74"
+interior = 0
+locked = false
+model = 482
+pos = [1663.6519, -2111.1819, 13.6719]
+respawn_delay = 120
+rot = [0.0, 0.0, -90.0]
+
+[vehicle.attrs]
+gang = "aztec"
+
+[[vehicle]]
+colors = [2, 0]
+frozen = false
+health = 1000
+id = "v80"
+interior = 0
+locked = false
+model = 534
+pos = [1698.7891, -2096.6191, 13.3698]
+respawn_delay = 120
+rot = [0.0, 0.0, -180.0]
+
+[vehicle.attrs]
+gang = "aztec"
+
+[[vehicle]]
+colors = [2, 0]
+frozen = false
+health = 1000
+id = "v82"
+interior = 0
+locked = false
+model = 567
+pos = [1711.0605, -2117.71, 13.4151]
+respawn_delay = 120
+rot = [0.0, 0.0, -90.0]
+
+[vehicle.attrs]
+gang = "aztec"
+
+[[vehicle]]
+colors = [2, 0]
+frozen = false
+health = 1000
+id = "v84"
+interior = 0
+locked = false
+model = 536
+pos = [1724.8204, -2099.2107, 13.2844]
+respawn_delay = 120
+rot = [0.0, 0.0, -180.0]
+
+[vehicle.attrs]
+gang = "aztec"
+
+[[vehicle]]
+colors = [2, 0]
+frozen = false
+health = 1000
+id = "v86"
+interior = 0
+locked = false
+model = 518
+pos = [1724.9984, -2126.4395, 13.2179]
+respawn_delay = 120
+rot = [0.0, 0.0, 0.0]
+
+[vehicle.attrs]
+gang = "aztec"
+
+[[vehicle]]
+colors = [2, 0]
+frozen = false
+health = 1000
+id = "v87"
+interior = 0
+locked = false
+model = 468
+pos = [1681.3575, -2124.0618, 13.2157]
+respawn_delay = 120
+rot = [0.0, 0.0, 0.0]
+
+[vehicle.attrs]
+gang = "aztec"
+
+[[vehicle]]
+colors = [2, 0]
+frozen = false
+health = 1000
+id = "v88"
+interior = 0
+locked = false
+model = 468
+pos = [1680.0, -2124.0, 13.3069]
+respawn_delay = 120
+rot = [0.0, 0.0, 0.0]
+
+[vehicle.attrs]
+gang = "aztec"
+
+[[vehicle]]
+colors = [2, 0]
+frozen = false
+health = 1000
+id = "v89"
+interior = 0
+locked = false
+model = 567
+pos = [1690.0, -2118.0, 13.3735]
+respawn_delay = 120
+rot = [0.0, 0.0, -90.0]
+
+[vehicle.attrs]
+gang = "aztec"
+
+[[vehicle]]
+colors = [2, 0]
+frozen = false
+health = 1000
+id = "v90"
+interior = 0
+locked = false
+model = 567
+pos = [1698.0, -2118.0, 13.5252]
+respawn_delay = 120
+rot = [0.0, 0.0, -90.0]
+
+[vehicle.attrs]
+gang = "aztec"
+
+[[vehicle]]
+colors = [2, 0]
+frozen = false
+health = 1000
+id = "v93"
+interior = 0
+locked = false
+model = 480
+pos = [1704.8282, -2125.9294, 13.3969]
+respawn_delay = 120
+rot = [0.0, 0.0, 0.0]
+
+[vehicle.attrs]
+gang = "aztec"
+
+[[vehicle]]
+colors = [2, 0]
+frozen = false
+health = 1000
+id = "v94"
+interior = 0
+locked = false
+model = 567
+pos = [1718.9999, -2118.0, 13.3466]
+respawn_delay = 120
+rot = [0.0, 0.0, -90.0]
+
+[vehicle.attrs]
+gang = "aztec"
+
+[[vehicle]]
+colors = [6, 0]
+frozen = false
+health = 1000
+id = "v96"
+interior = 0
+locked = false
+model = 478
+pos = [2771.0, -1604.537, 10.9191]
+respawn_delay = 120
+rot = [0.0, 0.0, -90.0]
+
+[vehicle.attrs]
+gang = "vagos"
+
+[[vehicle]]
+colors = [6, 0]
+frozen = false
+health = 1000
+id = "v97"
+interior = 0
+locked = false
+model = 482
+pos = [2771.0, -1608.9147, 11.0469]
+respawn_delay = 120
+rot = [0.0, 0.0, -90.0]
+
+[vehicle.attrs]
+gang = "vagos"
+
+[[vehicle]]
+colors = [6, 0]
+frozen = false
+health = 1000
+id = "v98"
+interior = 0
+locked = false
+model = 468
+pos = [2770.0, -1625.0, 10.6819]
+respawn_delay = 120
+rot = [0.0, 0.0, 0.0]
+
+[vehicle.attrs]
+gang = "vagos"
+
+[[vehicle]]
+colors = [6, 0]
+frozen = false
+health = 1000
+id = "v99"
+interior = 0
+locked = false
+model = 468
+pos = [2772.0, -1625.0, 10.6819]
+respawn_delay = 120
+rot = [0.0, 0.0, 0.0]
+
+[vehicle.attrs]
+gang = "vagos"

@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Freeroam</title>
+<link rel="stylesheet" href="kit.css">
+<link rel="stylesheet" href="hud.css">
+<script src="kit.js" defer></script>
+<script src="hud.js" defer></script>
+</head>
+<body>
+<div class="stage" id="stage" hidden>
+  <main class="panel" id="menu">
+    <header class="head">
+      <div>
+        <h1>Freeroam</h1>
+        <p id="featured" class="muted"></p>
+      </div>
+      <div class="actions">
+        <button id="close" class="btn secondary small" type="button">Back to the game</button>
+      </div>
+    </header>
+    <div class="mark"></div>
+    <div class="body">
+      <nav class="nav">
+        <div id="sections" class="rows"></div>
+        <button id="mode" class="btn ghost small" type="button">Change mode</button>
+      </nav>
+      <section class="content scroll">
+        <p id="notice" class="notice warn" hidden></p>
+        <p id="activity" class="notice" hidden></p>
+        <div id="content"></div>
+      </section>
+    </div>
+    <footer class="hints">
+      <span><kbd>↑</kbd><kbd>↓</kbd>Section</span>
+      <span><kbd>Backspace</kbd>Back to the game</span>
+    </footer>
+  </main>
+</div>
+</body>
+</html>

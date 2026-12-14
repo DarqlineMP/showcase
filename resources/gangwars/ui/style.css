@@ -1,0 +1,280 @@
+/* The pages of Gang Wars on top of kit.css. */
+
+.page {
+  width: calc(960 * var(--u));
+  max-width: 94vw;
+  max-height: 94vh;
+  display: flex;
+  flex-direction: column;
+}
+
+.page.wide {
+  width: calc(1240 * var(--u));
+}
+
+.foot {
+  margin-top: calc(20 * var(--u));
+}
+
+/* ---------- Choose ---------- */
+
+.split {
+  display: flex;
+  gap: calc(24 * var(--u));
+  min-height: 0;
+}
+
+.gangs {
+  flex: 1;
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: calc(12 * var(--u));
+  align-content: start;
+}
+
+.gang {
+  min-height: calc(150 * var(--u));
+  padding-top: calc(24 * var(--u));
+}
+
+/* The gang's color runs along the top of its tile, as its zones are drawn on the radar. */
+.gang::before {
+  content: "";
+  position: absolute;
+  left: 0;
+  right: 0;
+  top: 0;
+  height: calc(5 * var(--u));
+  background: var(--gang);
+}
+
+.gang h2 {
+  font-size: calc(28 * var(--u));
+  color: var(--gang);
+}
+
+.gang:disabled h2 {
+  opacity: 0.55;
+}
+
+.gang footer {
+  display: flex;
+  align-items: center;
+  gap: calc(10 * var(--u));
+  margin-top: auto;
+  font-size: calc(16 * var(--u));
+}
+
+.gang .players {
+  color: rgb(var(--time));
+  margin-right: auto;
+}
+
+.rules {
+  flex: 0 0 calc(420 * var(--u));
+  max-height: calc(560 * var(--u));
+  padding: calc(4 * var(--u)) calc(12 * var(--u)) 0 calc(20 * var(--u));
+  border-left: 1px solid rgb(var(--text) / 0.1);
+  font-size: calc(16 * var(--u));
+  line-height: 1.45;
+}
+
+.rules ul {
+  margin: 0;
+  padding-left: calc(18 * var(--u));
+}
+
+.rules li {
+  margin-bottom: calc(10 * var(--u));
+}
+
+.rules li::marker {
+  color: rgb(var(--accent));
+}
+
+/* ---------- Gang ---------- */
+
+.columns {
+  display: grid;
+  grid-template-columns: 5fr 7fr;
+  gap: calc(36 * var(--u));
+}
+
+.fight {
+  padding: calc(14 * var(--u)) calc(18 * var(--u));
+  background: rgb(var(--text) / 0.04);
+  border-left: calc(3 * var(--u)) solid rgb(var(--accent));
+}
+
+.fight-title {
+  font-size: calc(20 * var(--u));
+  font-weight: 600;
+  margin-bottom: calc(4 * var(--u));
+}
+
+.fight-time {
+  margin-top: calc(10 * var(--u));
+  font-weight: 600;
+  font-variant-numeric: tabular-nums;
+  color: rgb(var(--accent));
+}
+
+.kills {
+  display: flex;
+  align-items: baseline;
+  gap: calc(10 * var(--u));
+  margin-top: calc(8 * var(--u));
+  font-size: calc(40 * var(--u));
+  font-weight: 600;
+  font-variant-numeric: tabular-nums;
+}
+
+.buttons.start {
+  margin-top: calc(14 * var(--u));
+}
+
+#reason {
+  margin-top: calc(4 * var(--u));
+}
+
+.support {
+  margin-top: calc(16 * var(--u));
+  display: flex;
+  flex-direction: column;
+  gap: calc(6 * var(--u));
+}
+
+.support .buttons {
+  margin-top: calc(6 * var(--u));
+}
+
+.standing {
+  display: flex;
+  align-items: flex-end;
+  gap: calc(36 * var(--u));
+  margin-top: calc(26 * var(--u));
+  padding-top: calc(18 * var(--u));
+  border-top: 1px solid rgb(var(--text) / 0.08);
+}
+
+.rank {
+  flex: 0 0 calc(360 * var(--u));
+}
+
+.rank h2 {
+  font-size: calc(26 * var(--u));
+}
+
+.stats {
+  flex: 1;
+  display: grid;
+  grid-template-columns: repeat(6, auto);
+  justify-content: space-between;
+  margin: 0;
+}
+
+.stats dt {
+  font-size: calc(24 * var(--u));
+  font-weight: 600;
+  font-variant-numeric: tabular-nums;
+}
+
+.stats dd {
+  margin: 0;
+  color: rgb(var(--time));
+  font-size: calc(14 * var(--u));
+}
+
+/* ---------- Armory ---------- */
+
+.kits {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: calc(12 * var(--u));
+}
+
+.kit {
+  display: flex;
+  flex-direction: column;
+  gap: calc(6 * var(--u));
+  padding: calc(16 * var(--u)) calc(18 * var(--u)) calc(18 * var(--u));
+  background: rgb(var(--text) / 0.04);
+  border: 1px solid rgb(var(--text) / 0.1);
+}
+
+.kit.selected {
+  border-color: rgb(var(--accent));
+  background: linear-gradient(160deg, rgb(var(--accent) / 0.18), rgb(var(--accent) / 0.03) 70%);
+}
+
+.kit-head {
+  display: flex;
+  align-items: center;
+  gap: calc(10 * var(--u));
+  margin-bottom: calc(6 * var(--u));
+}
+
+.kit-head h2 {
+  margin-right: auto;
+}
+
+.kit .picker {
+  margin-bottom: calc(6 * var(--u));
+}
+
+.kit > .btn {
+  align-self: flex-start;
+  margin-top: calc(8 * var(--u));
+}
+
+/* ---------- Results ---------- */
+
+.outcome {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: calc(16 * var(--u));
+  margin-bottom: calc(20 * var(--u));
+  font-size: calc(20 * var(--u));
+}
+
+.earned {
+  font-weight: 600;
+  color: rgb(var(--accent));
+}
+
+.territory {
+  display: flex;
+  gap: calc(2 * var(--u));
+  height: calc(10 * var(--u));
+}
+
+.territory i {
+  flex-basis: 0;
+}
+
+.legend {
+  display: flex;
+  flex-wrap: wrap;
+  gap: calc(6 * var(--u)) calc(24 * var(--u));
+  margin: calc(10 * var(--u)) 0 calc(20 * var(--u));
+  padding: 0;
+  list-style: none;
+  font-size: calc(16 * var(--u));
+}
+
+.legend li {
+  display: flex;
+  align-items: center;
+  gap: calc(8 * var(--u));
+}
+
+/* The only part of the panel that shrinks: a long table scrolls and keeps the footer on screen. */
+.standings {
+  min-height: 0;
+}
+
+.swatch {
+  width: calc(10 * var(--u));
+  height: calc(10 * var(--u));
+}

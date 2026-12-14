@@ -1,0 +1,188 @@
+/* The Freeroam menu on top of kit.css. The HUD page is transparent until the menu has the input. */
+
+body {
+  background: transparent;
+  transition: background 160ms ease-out;
+}
+
+#menu {
+  width: calc(1180 * var(--u));
+  max-width: 94vw;
+  height: calc(700 * var(--u));
+  max-height: 92vh;
+  display: flex;
+  flex-direction: column;
+}
+
+.body {
+  flex: 1;
+  min-height: 0;
+  display: flex;
+  gap: calc(28 * var(--u));
+}
+
+.nav {
+  flex: 0 0 calc(250 * var(--u));
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  margin-left: calc(-32 * var(--u));
+}
+
+.nav .row {
+  font-size: calc(19 * var(--u));
+  min-height: calc(44 * var(--u));
+  padding-left: calc(40 * var(--u));
+}
+
+.nav .row.selected::before {
+  left: calc(18 * var(--u));
+}
+
+.nav > .btn {
+  align-self: flex-start;
+  margin-left: calc(28 * var(--u));
+}
+
+.content {
+  flex: 1;
+  min-width: 0;
+  padding-right: calc(10 * var(--u));
+}
+
+.content > .notice {
+  margin-bottom: calc(14 * var(--u));
+}
+
+.lead {
+  margin-bottom: calc(14 * var(--u));
+}
+
+/* ---------- Garage and cities ---------- */
+
+.tiles {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: calc(10 * var(--u));
+}
+
+.tiles .tile {
+  min-height: calc(112 * var(--u));
+}
+
+.tiles h2 {
+  font-size: calc(24 * var(--u));
+}
+
+.tiles footer {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: calc(8 * var(--u));
+  margin-top: auto;
+  font-size: calc(15 * var(--u));
+}
+
+.tiles .go {
+  color: rgb(var(--accent));
+  font-weight: 600;
+}
+
+.tile:hover .go {
+  color: #fff;
+}
+
+.cities .tile {
+  min-height: calc(150 * var(--u));
+}
+
+.tiles footer.lines {
+  flex-direction: column;
+  align-items: flex-start;
+  gap: calc(4 * var(--u));
+}
+
+.tiles .line {
+  display: flex;
+  align-items: center;
+  gap: calc(8 * var(--u));
+}
+
+.random {
+  margin-top: calc(14 * var(--u));
+}
+
+/* ---------- Activities ---------- */
+
+.activities {
+  display: flex;
+  flex-direction: column;
+}
+
+.activity {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: calc(24 * var(--u));
+  padding: calc(16 * var(--u)) 0;
+  border-top: 1px solid rgb(var(--text) / 0.08);
+}
+
+.activity:first-child {
+  border-top: 0;
+  padding-top: 0;
+}
+
+.activity-head {
+  display: flex;
+  align-items: baseline;
+  gap: calc(12 * var(--u));
+  margin-bottom: calc(4 * var(--u));
+}
+
+.activity p {
+  max-width: 40em;
+}
+
+.activity .btn {
+  flex: none;
+  min-width: calc(110 * var(--u));
+}
+
+/* ---------- Records ---------- */
+
+.own {
+  display: flex;
+  gap: calc(40 * var(--u));
+  margin-top: calc(20 * var(--u));
+  padding-top: calc(14 * var(--u));
+  border-top: 1px solid rgb(var(--text) / 0.08);
+}
+
+.own div {
+  display: flex;
+  flex-direction: column;
+}
+
+.own b {
+  font-size: calc(24 * var(--u));
+  font-weight: 600;
+  font-variant-numeric: tabular-nums;
+}
+
+/* ---------- Help ---------- */
+
+.help {
+  margin: 0;
+  padding-left: calc(18 * var(--u));
+  line-height: 1.5;
+}
+
+.help li {
+  margin-bottom: calc(8 * var(--u));
+  max-width: 44em;
+}
+
+.help li::marker {
+  color: rgb(var(--accent));
+}
