@@ -1,0 +1,7 @@
+name = "deathmatch"
+type = "gamemode"
+
+[server]
+scripts = ["server.lua"]
+dependencies = ["modes"]
+exports = ["admit", "enter", "leave", "card", "leave_warning", "menu"]

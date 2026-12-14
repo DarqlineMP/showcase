@@ -3,4 +3,4 @@ type = "library"
 
 [server]
 scripts = ["server.lua"]
-dependencies = ["modes", "freeroam", "gangwars"]
+dependencies = ["modes", "freeroam", "gangwars", "deathmatch"]
