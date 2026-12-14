@@ -19,7 +19,7 @@ Copy `deathmatch` into the server's `resources/` with the showcase resources and
 Two players, A and B.
 
 1. A joins. The mode page shows the Grove Deathmatch card with its end date. A picks it and spawns on Grove Street
-   with a Desert Eagle, an M4 and armor; the status line shows `Kills 0`.
+   with a Desert Eagle, an M4, armor and pro skill with every weapon; the status line shows `Kills 0`.
 2. B picks Freeroam and drives to Grove Street. A and B do not see each other.
 3. B opens the mode page (Menu key, then **Change mode**) and picks Grove Deathmatch. A kills B: A's status line shows
    `Kills 1`, both see the kill in the kill feed, and B respawns on the street after three seconds.
