@@ -188,7 +188,7 @@ dlmp.add_event_handler("resource_start", dlmp.resource_root, function()
     local block = modes.register({
         resource = "deathmatch",
         title = "Grove Deathmatch",
-        description = "Everyone against everyone on Grove Street. First to 10 kills wins the round.",
+        description = "Everyone against everyone on Grove Street. First to " .. WIN_KILLS .. " kills wins the round.",
         order = 50,
         worlds = 1,
         ends = "2027-01-31",

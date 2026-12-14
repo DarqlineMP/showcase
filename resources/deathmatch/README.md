@@ -14,6 +14,9 @@ kills table, with a **Change mode** button that opens the mode page.
 Copy `deathmatch` into the server's `resources/` with the showcase resources and add it to the startup list:
 `DARQLINEMP_RESOURCES_STARTUP=accounts,modes,freeroam,gangwars,deathmatch`. It needs no settings.
 
+Its card sets `ends = "2027-01-31"`. From February 1, 2027 (UTC), the coordinator keeps the mode off the mode page on
+any server, a local one too. To play it after that date, set a later `ends` in `server.lua`.
+
 ## Test scenario
 
 Two players, A and B.

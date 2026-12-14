@@ -15,11 +15,11 @@ contract and the rules a mode follows.
 - The mode's folder, `resources/<name>/`, with its `resource.toml`, its scripts and its tests in `tests/`. The name
   uses lowercase letters, digits, `_` and `-`, and starts with a letter or a digit.
 - A `README.md` in that folder with three sections:
-  - **Maintainer**: the GitHub account that answers for the mode and fixes it.
+  - **Maintainer**: the GitHub username of the person who maintains the mode.
   - **Running**: what to start besides the showcase resources, and any setting the mode needs.
   - **Test scenario**: the steps a reviewer plays in the game, and what each step should show.
-- An `ends` date in the mode's card: the last day of its trial on the official server, in UTC. The reviewer agrees on
-  the date with the author.
+- An `ends` date in the mode's card: the last day of its trial on the official server, in UTC. The author proposes a
+  date, and the reviewer confirms it or agrees on another one.
 - The pull request template, filled in.
 
 Check the mode on the server release in `server-version` before you open the pull request: start it with the showcase
