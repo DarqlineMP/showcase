@@ -10,6 +10,7 @@ local TOP_ROWS = 256
 local INFO = 0x33CCFF
 local HEALTH_PICKUP, ARMOR_PICKUP = 1240, 1242
 local KILLS_LINE = 1
+local PRO_SKILL = 999 -- every weapon class at the top skill level
 
 local SPAWNS = {
     { x = 2495.0, y = -1687.0, z = 13.5, heading = 0 },
@@ -60,6 +61,10 @@ local function arm(player)
     player:clear_weapons()
     player:give_weapon(24, 70)
     player:give_weapon(31, 200, true)
+    -- Weapon skills are the player's state, which the mode sets like its weapons: the server starts them at zero.
+    for class = 0, 10 do
+        player:set_weapon_skill(class, PRO_SKILL)
+    end
 end
 
 -- Places the player on the street: a living one at once, one that has not spawned yet spawns there, a dead one
