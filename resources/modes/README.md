@@ -44,8 +44,9 @@ coordinator's manifest.
 
 A complete mode to start from is Grove Deathmatch: its [manifest](../deathmatch/resource.toml),
 [server.lua](../deathmatch/server.lua) with every export, and [tests](../deathmatch/tests/deathmatch.lua). To try a
-change, run the showcase with `deathmatch` in the startup list, set `WIN_KILLS` in its `server.lua` to 5 and run
-`resource reload deathmatch` in the server console. The reload stops the mode, so its players go to Freeroam; pick
+change, run the showcase with `deathmatch` in the startup list, set `WIN_KILLS` to 5 in the server's copy,
+`resources/deathmatch/server.lua` in the server folder, and run `resource reload deathmatch` in the server console: the
+reload reads that copy, not this repository. The reload stops the mode, so its players go to Freeroam; pick
 Grove Deathmatch on the mode page again, and its card says "First to 5 kills wins". `darqlinemp-server test deathmatch`
 then shows the tests that still expect 10.
 
@@ -79,7 +80,7 @@ the player leaves:
 | the mode page moves them to another mode | asks the new mode's `admit`, calls the old mode's `leave`, then the new mode's `enter` | drops its state in `leave` |
 | the mode calls `release(mode, id)` | sends the player to Freeroam without calling `leave` | drops its state before it calls `release` |
 | the mode's `ends` date has passed | calls the mode's `leave`, then sends the player to Freeroam | drops its state in `leave` |
-| the mode stops | sends its players to Freeroam without calling `leave` | undoes, in its own `resource_stop` handler, the player state that outlives the resource, such as a frozen player or HUD lines |
+| the mode stops | sends its players to Freeroam without calling `leave` | undoes, in its own `resource_stop` handler registered with `{ priority = "high" }`, the player state that outlives the resource, such as a frozen player or HUD lines. The high priority runs it before the coordinator's handler, which moves the players into Freeroam: at the normal priority, Freeroam could set a HUD line first and the old mode's cleanup would then clear it |
 | the player disconnects | forgets the player and calls nothing | drops its state in its own `player_disconnect` handler, through the player handle the event passes |
 
 ### Rules
