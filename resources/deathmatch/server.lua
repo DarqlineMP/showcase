@@ -57,7 +57,7 @@ end
 
 local function arm(player)
     player:set_health(100)
-    player:add_armor(50, 50)
+    player:set_armor(50)
     player:clear_weapons()
     player:give_weapon(24, 70)
     player:give_weapon(31, 200, true)
@@ -97,6 +97,7 @@ local function show_top(player)
     for i = #rows, TOP_ROWS + 1, -1 do
         rows[i] = nil
     end
+    -- The table may outlive the player's stay in the mode (the trial ends while it is open): both buttons still work.
     return dlmp.show_dialog(player, {
         kind = "table",
         title = "Kills",
@@ -105,10 +106,20 @@ local function show_top(player)
         button1 = "Close",
         button2 = "Change mode",
     }, function(who, button)
-        if button == 2 and member(who) then
+        if button == 2 then
             modes.choose(who:id())
         end
     end)
+end
+
+-- Drops everything the mode holds for the player.
+local function drop(player)
+    if not member(player) then
+        return
+    end
+    kills[player:id()], deaths[player:id()] = nil, nil
+    count = count - 1
+    dlmp.clear_status_line(player, KILLS_LINE)
 end
 
 --- Exported: the deathmatch takes every player.
@@ -136,16 +147,6 @@ function enter(id)
     show_kills(player)
     tell(player, "Grove Deathmatch: first to " .. WIN_KILLS .. " kills wins. The Menu key shows who is winning.")
     return true
-end
-
--- Drops everything the mode holds for the player.
-local function drop(player)
-    if not member(player) then
-        return
-    end
-    kills[player:id()], deaths[player:id()] = nil, nil
-    count = count - 1
-    dlmp.clear_status_line(player, KILLS_LINE)
 end
 
 --- Exported: lets player `id` go to another mode; the next mode places it.
@@ -219,12 +220,13 @@ dlmp.add_event_handler("resource_start", dlmp.resource_root, function()
     assert(dlmp.create_object({ model = 3279, x = 2496.0, y = -1648.0, z = 12.5, rz = 90, virtual_world = world }))
 end)
 
--- The coordinator sends the players to the default mode without calling `leave`: the HUD line outlives the resource.
+-- The coordinator sends the players to the default mode without calling `leave`, and the HUD line outlives the
+-- resource: the stop clears it ahead of the coordinator, so that it clears no line of the next mode.
 dlmp.add_event_handler("resource_stop", dlmp.resource_root, function()
     for _, player in ipairs(members()) do
         dlmp.clear_status_line(player, KILLS_LINE)
     end
-end)
+end, { priority = "high" })
 
 dlmp.add_event_handler("player_disconnect", dlmp.root, function(player)
     drop(player)
