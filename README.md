@@ -10,7 +10,7 @@ A player picks a mode when joining and can switch modes later without reconnecti
 | Resource | What it is |
 |---|---|
 | [`modes`](resources/modes/README.md) | The mode coordinator: the mode page, moves between modes, chat per virtual world and operator bans. It has no rules of its own, and every mode, including a community mode, plugs into it the same way. |
-| `freeroam` | The default mode: the open city with a garage, time trials, group races, a heist and records. |
+| `freeroam` | The default mode: the open city with a garage, time trials, group races, the intercept and records. |
 | `gangwars` | Four gangs fight for the zones of Los Santos over a season, with a treasury, an arsenal and ranks. |
 | [`deathmatch`](resources/deathmatch/README.md) | A community mode on trial: everyone against everyone on Grove Street. |
 | `official` | Tests only: it depends on every mode to test the moves between them. The server does not run it. |
