@@ -9,7 +9,6 @@ local spawn = require("spawn")
 local activity = require("activity")
 local garage = require("garage")
 local route = require("route")
-local heist = require("heist")
 local store = require("store")
 local score = require("score")
 
@@ -25,7 +24,6 @@ local HELP = {
     "Time trial: drive the city's route against the clock, any time.",
     "Group race: everyone drives the same car. Sign-ups close 30 seconds after the first racer joins; at least two racers are needed. Keep playing while you wait.",
     "Intercept: now and then a marked van appears. Drive it through the checkpoints, or destroy it to stop the delivery.",
-    "Heist: enter the yard, grab the bag, and deliver it to the marked drop-off within 90 seconds. You play it alone, in a world of your own.",
     "Cities: where you respawn. /city explores the others too.",
     "Hold P for the score of the session. Best times, wins and completions stay with your profile.",
 }
@@ -172,10 +170,6 @@ local function run(player, name, args)
             player:send_message("You left the group race.")
         end
         return result ~= nil, err
-    elseif name == "heist" then
-        return heist.start(player, function(who)
-            report(who, spawn.to_city(who, spawn.featured()))
-        end)
     elseif name == "city" then
         local city = args.city == "random" and spawn.CITIES[math.random(#spawn.CITIES)] or spawn.city(args.city)
         if not city then
@@ -190,7 +184,6 @@ local ACTIONS = {
     take = { model = { type = "integer" } },
     trial = {},
     race = { join = { type = "boolean" } },
-    heist = {},
     city = { city = { type = "string", max_len = 8 } },
     mode = {},
     close = {},

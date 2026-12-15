@@ -1,5 +1,5 @@
 -- Freeroam, the default mode of the official server: the three cities on the freeroam map with the garage, the routes,
--- the intercept and the heist, their records and the score. It started as a fork of the server's `demo` resource and
+-- the intercept, their records and the score. It started as a fork of the server's `demo` resource and
 -- runs as a mode of the coordinator (`modes`): the coordinator moves players in and out through the exports below, and
 -- every topic acts only on the players Freeroam holds.
 
@@ -14,7 +14,6 @@ local spawn = require("spawn")
 local garage = require("garage")
 require("route")
 require("intercept")
-local heist = require("heist")
 local menu_ui = require("menu")
 
 local modes = dlmp.import("modes")
@@ -82,14 +81,12 @@ function menu(id)
 end
 
 dlmp.add_event_handler("resource_start", dlmp.resource_root, function()
-    local block = modes.register({
+    modes.register({
         resource = "freeroam",
         title = "Freeroam",
-        description = "Explore Los Santos, San Fierro, and Las Venturas. Pick a vehicle, race, or try a solo heist.",
+        description = "Explore Los Santos, San Fierro, and Las Venturas. Pick a vehicle and race the clock or other drivers.",
         order = 1,
         default = true,
-        worlds = heist.WORLDS,
         root = tostring(dlmp.resource_root),
     })
-    mode.first_world = block.first
 end)

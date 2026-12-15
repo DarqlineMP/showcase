@@ -92,14 +92,10 @@ const VIEWS = {
           "Group race",
           button("btn", "", () => darqlinemp.action("race", { join: !state.race.joined })),
         ),
-        activityRow(
-          "Heist",
-          button("btn primary", "Start", () => darqlinemp.action("heist", {})),
-        ),
       );
     },
     update(box) {
-      const [trial, raceRow, heist] = box.children;
+      const [trial, raceRow] = box.children;
       const city = cityName(state.featured);
       const race = state.race;
       let raceNote =
@@ -113,11 +109,6 @@ const VIEWS = {
       }
       setRow(trial, city, "The city's route against the clock, in the vehicle of your last garage pick.");
       setRow(raceRow, race.waiting > 0 ? race.city : city, raceNote);
-      setRow(
-        heist,
-        null,
-        "Enter the yard, grab the bag, and deliver it to the marked drop-off within 90 seconds. Solo, in a world of your own.",
-      );
       const join = raceRow.lastChild;
       join.className = race.joined ? "btn secondary" : "btn primary";
       join.textContent = race.joined ? "Leave" : "Join";

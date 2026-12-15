@@ -1,6 +1,6 @@
 -- Players crossing between the modes of the official server through the coordinator. The test world starts the
--- deathmatch first, which gets world 1000; Freeroam gets worlds 1001..2000 for its heists and Gang Wars plays in 2001.
-local GANG_WORLD = 2001
+-- deathmatch first, which gets world 1000; Freeroam plays only in world 0, so Gang Wars plays in 1001.
+local GANG_WORLD = 1001
 local DEATHMATCH_WORLD = 1000
 local JAN_1 = 1798761600 -- 2027-01-01 00:00 UTC, within the deathmatch's trial
 local FEB_1 = 1801440000 -- 2027-02-01 00:00 UTC, the trial is over

@@ -1,13 +1,10 @@
--- Freeroam is a mode of the official server's coordinator (`modes`): the players it holds now, and the worlds it got.
+-- Freeroam is a mode of the official server's coordinator (`modes`): the players it holds now.
 -- Every handler that acts on a player checks `has` first, and what reaches players goes to `players`, not the server.
 
 local M = {}
 
 -- player id -> true while Freeroam holds the player
 local members = {}
-
---- The first world of the block the coordinator gave Freeroam; set when it registers.
-M.first_world = nil
 
 --- Whether Freeroam holds the player.
 function M.has(player)
