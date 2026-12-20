@@ -1,6 +1,6 @@
 -- The gang houses on the map: an interior with one door that lets in only its gang, the armory inside and the gang's
--- cars outside. Wherever a player arrives, doors ignore it until it walks off that point. An empty gang car goes back
--- to its place after the map's `respawn_delay`, and so does a wreck.
+-- cars outside. Wherever a player arrives, doors ignore it until it walks off that point. The server brings an empty gang
+-- car or a wreck back to its place after the map's `respawn_delay`.
 
 local gangs = require("gangs")
 local members = require("members")
@@ -22,9 +22,6 @@ local doors = {} -- pickup id -> { gang, kind = "enter"|"exit" }
 local entrance = {} -- gang id -> { x, y, z } of its street door
 local armories = {} -- world marker id -> gang id
 local car_gang = {} -- vehicle id -> gang id
-local car_delay = {} -- vehicle id -> seconds an empty car or a wreck waits before it goes back
-local car_timer = {} -- vehicle id -> the timer that brings it back
-local seated = {} -- player id -> the gang car that goes back to its place and that the player entered last
 local landed = {} -- player id -> { player, x, y, z }: where it arrived, while it still stands there
 local on_armory -- fun(player, inside: boolean)
 
@@ -104,7 +101,6 @@ function M.init(map, document, world, armory)
         local gang = gangs.get(entry.attrs.gang)
         if gang then
             car_gang[entry.vehicle:id()] = gang.id
-            car_delay[entry.vehicle:id()] = entry.respawn_delay
         end
     end
     for _, gang in ipairs(gangs.season()) do
@@ -147,40 +143,9 @@ function M.arrived(player)
     end
 end
 
-local function bring_back(vehicle)
-    local id = vehicle:id()
-    local delay = car_delay[id]
-    if not delay or delay <= 0 then
-        return
-    end
-    if car_timer[id] then
-        car_timer[id]:cancel()
-    end
-    car_timer[id] = dlmp.set_timer(delay * 1000, 1, function()
-        car_timer[id] = nil
-        if vehicle:occupant_count() == 0 then
-            local ok, err = dlmp.respawn_vehicle(vehicle)
-            if not ok then
-                print(string.format("gangwars: cannot bring back vehicle %d: %s", id, tostring(err)))
-            end
-        end
-    end)
-end
-
--- A disconnect or a move to another world frees the player's seat without `player_exit_vehicle`: the car still goes
--- back once empty.
-local function free_seat(id)
-    local vehicle = seated[id]
-    seated[id] = nil
-    if vehicle then
-        bring_back(vehicle)
-    end
-end
-
---- Forgets where the player arrived and the gang car it sat in: the player dies or leaves the mode's world.
+--- Forgets where the player arrived: the player dies or leaves the mode's world.
 function M.forget(player)
     landed[player:id()] = nil
-    free_seat(player:id())
 end
 
 -- A door: the street door takes its gang's members into the house, the house door takes them out onto the street.
@@ -225,29 +190,6 @@ dlmp.add_event_handler("vehicle_start_enter", dlmp.root, function(vehicle, playe
     if gang and members.gang(player) ~= gang then
         player:send_message("This car belongs to " .. gangs.get(gang).name .. ".")
         return false
-    end
-end)
-
-dlmp.add_event_handler("player_enter_vehicle", dlmp.root, function(player, vehicle)
-    local id = vehicle:id()
-    local timer = car_timer[id]
-    if timer then
-        timer:cancel()
-        car_timer[id] = nil
-    end
-    seated[player:id()] = car_delay[id] and vehicle or nil
-end)
-
-dlmp.add_event_handler("player_exit_vehicle", dlmp.root, function(player, vehicle)
-    seated[player:id()] = nil
-    if car_gang[vehicle:id()] then
-        bring_back(vehicle)
-    end
-end)
-
-dlmp.add_event_handler("vehicle_death", dlmp.resource_root, function(vehicle)
-    if car_gang[vehicle:id()] then
-        bring_back(vehicle)
     end
 end)
 
