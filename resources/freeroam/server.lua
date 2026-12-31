@@ -14,6 +14,7 @@ local spawn = require("spawn")
 local garage = require("garage")
 require("route")
 require("intercept")
+require("shops")
 local menu_ui = require("menu")
 
 local modes = dlmp.import("modes")
